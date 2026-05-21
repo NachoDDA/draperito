@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { LegalPage } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
   title: "Aviso Legal",
   description:
     "Información legal del sitio web de Dra. Clara Vidal Millet — perito médico en Valencia.",
-  alternates: { canonical: "/aviso-legal" },
+  alternates: { canonical: "/aviso-legal", types: LLM_ALTERNATE_TYPES },
   robots: { index: true, follow: true },
 };
 

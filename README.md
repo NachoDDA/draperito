@@ -116,6 +116,19 @@ The WhatsApp number is empty by default; the link still opens WhatsApp with the 
 - "Antes, una duda rápida" button in the final CTA
 - Footer link
 
+## LLM discoverability
+
+The site publishes two LLM-readable files at the root, following the [llms.txt convention](https://llmstxt.org):
+
+- [`/llms.txt`](app/llms.txt/route.ts) — concise markdown index (H1, summary, sections of linked resources).
+- [`/llms-full.txt`](app/llms-full.txt/route.ts) — full markdown body of every page concatenated, ~3000 words, no HTML/CSS chrome.
+
+LLM-capable agents that know the convention (Claude web search, Perplexity, etc.) will preferentially read these files and produce cleaner citations. Crawlers that don't know about llms.txt still index the HTML normally — there's no failure mode.
+
+`robots.txt` also explicitly allows the major LLM bots (GPTBot, ClaudeBot, Google-Extended, PerplexityBot, CCBot, etc.) as a positive discoverability signal.
+
+> **Important — keep these files in sync.** The content in `app/llms.txt/route.ts` and `app/llms-full.txt/route.ts` is **duplicated** from the JSX pages. When you edit any visible page copy, update the matching strings in these route files too. A future refactor could pull both from a shared `lib/content/` source; for now, the duplication is small and contained.
+
 ## Scroll animations
 
 The site uses pure-CSS scroll-driven reveals (`animation-timeline: view()`) on every section below the hero — each section fades in + slides up 20px as it enters the viewport. The animation is in `app/globals.css` under `.reveal`. Sections opt in by adding the `reveal` class.

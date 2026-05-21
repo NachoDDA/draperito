@@ -49,3 +49,10 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/claravidalmillet/";
 
 // Asset paths (served from /public).
 export const PORTRAIT_IMAGE = "/clara-portrait.jpg";
+
+// LLM-discoverability — markdown alternate exposed via <link rel="alternate">.
+// Spread this into each page's `alternates.types` because Next.js metadata
+// replaces the `alternates` object per page rather than merging.
+export const LLM_ALTERNATE_TYPES = {
+  "text/markdown": "/llms.txt",
+} as const;

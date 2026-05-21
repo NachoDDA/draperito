@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { LegalPage } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
   title: "Términos y Condiciones",
   description:
     "Condiciones de contratación de los servicios de valoración pericial médica de Dra. Clara Vidal Millet.",
-  alternates: { canonical: "/terminos-y-condiciones" },
+  alternates: { canonical: "/terminos-y-condiciones", types: LLM_ALTERNATE_TYPES },
   robots: { index: true, follow: true },
 };
 

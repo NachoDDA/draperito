@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { Header } from "@/components/shared/Header";
 import { Footer } from "@/components/shared/Footer";
 import { FloatingActions } from "@/components/shared/FloatingActions";
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   title: "Para abogados y despachos — Peritaje médico con defensa en sala",
   description:
     "Perito médico para abogados, despachos y aseguradoras en Valencia. Visión clínica completa del daño corporal, entrega en < 3 semanas, ratificación en Comunidad Valenciana.",
-  alternates: { canonical: "/abogados" },
+  alternates: { canonical: "/abogados", types: LLM_ALTERNATE_TYPES },
 };
 
 export default function AbogadosPage() {

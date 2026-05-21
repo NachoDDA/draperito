@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { LegalPage } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
   title: "Política de Privacidad",
   description:
     "Tratamiento de datos personales, incluidos datos de salud (art. 9 RGPD), por Dra. Clara Vidal Millet.",
-  alternates: { canonical: "/politica-de-privacidad" },
+  alternates: { canonical: "/politica-de-privacidad", types: LLM_ALTERNATE_TYPES },
   robots: { index: true, follow: true },
 };
 

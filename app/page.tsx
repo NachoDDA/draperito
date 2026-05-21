@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { Header } from "@/components/shared/Header";
 import { Footer } from "@/components/shared/Footer";
 import { FloatingActions } from "@/components/shared/FloatingActions";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title: "Perito médico en Valencia — Valoración del daño corporal",
   description:
     "Valoración pericial del daño corporal en Valencia. Médico especialista en Medicina Física y Rehabilitación. Informes periciales con visión clínica completa.",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", types: LLM_ALTERNATE_TYPES },
 };
 
 export default function HomePage() {

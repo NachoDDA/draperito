@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { LLM_ALTERNATE_TYPES } from "@/lib/config";
 import { LegalPage } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
   title: "Política de Cookies",
   description:
     "Esta web no usa cookies propias de seguimiento. Cal.com puede instalar sus propias cookies al reservar.",
-  alternates: { canonical: "/politica-de-cookies" },
+  alternates: { canonical: "/politica-de-cookies", types: LLM_ALTERNATE_TYPES },
   robots: { index: true, follow: true },
 };
 

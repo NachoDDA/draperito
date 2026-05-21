@@ -1,0 +1,307 @@
+// Full markdown body of every page on the site, concatenated.
+// Companion to /llms.txt — the index file points here for LLMs that want the
+// entire content in one fetch. No HTML / CSS chrome, just clean prose.
+//
+// IMPORTANT: when page content changes, update this file AND llms.txt/route.ts.
+
+export const dynamic = "force-static";
+
+const content = `# Inicio — Dra. Clara Vidal Millet
+URL: https://draperito.com/
+
+## Hero
+
+Perito médico · Valencia
+
+**¿Has sufrido una lesión? Valoramos sus secuelas y su impacto real en tu vida.**
+
+Perito con nº de colegiado 462875302 con capacitación en Valoración del Daño Corporal por el Ilustre Colegio Oficial de Médicos de Valencia.
+
+- CTA principal: Valorar mi caso (50 €) — https://cal.eu/clara-vidal-millet-ym8li5/valoracion
+- CTA secundario: Antes, dudas por WhatsApp — +34 696 782 485
+
+Credenciales destacadas:
+- Colegiada nº 462875302
+- Especialidad: Medicina Física y Rehabilitación
+- Sociedades científicas: SERMEF · SED · SERI
+
+## Para abogados (banner satélite)
+
+¿Eres abogado o despacho? Información técnica, modalidades de encargo y reunión profesional gratuita en una página aparte: https://draperito.com/abogados
+
+## 01 — Cuatro situaciones frecuentes
+
+### Has tenido un accidente de tráfico
+Coche, moto, atropello o caída del transporte público. Tienes lesiones, partes médicos y, probablemente, una oferta de la aseguradora que no sabes si es justa.
+- Cuantifico tus lesiones y secuelas.
+- Reviso la oferta antes de firmar.
+- Documento técnico para tu reclamación.
+- Marco normativo: Ley 35/2015 · Ley 5/2025 · baremo 2026.
+
+### ¿Has tenido un accidente laboral?
+Secuelas que limitan tu actividad, o discrepancia con la mutua sobre el alta o el grado de incapacidad.
+- Valoración del daño y limitaciones reales.
+- Apoyo médico para incapacidad o reclamación.
+- Marco normativo: RDL 8/2015 · baremo orientativo del Tribunal Supremo.
+
+### Tu aseguradora ofrece menos de lo que te corresponde
+Has recibido una propuesta que no cuadra con la gravedad real de tus lesiones, o llevas meses sin respuesta clara. Quieres saber qué pedir y por qué.
+- Análisis crítico de la oferta recibida.
+- Cifra independiente apoyada en baremo.
+- Argumentación técnica para negociar.
+- Vía extrajudicial y judicial.
+
+### Tienes ya un informe que no te convence
+Te han hecho una pericial que minimiza el daño o no recoge tu situación. Quieres una segunda lectura técnica.
+- Revisión clínica del informe adverso.
+- Identificación de errores u omisiones.
+- Contrainforme listo para procedimiento.
+- Informe pericial contradictorio.
+
+## 02 — Cómo trabajo tu caso: cuatro niveles, sin sorpresas económicas
+
+Cada paso tiene un coste claro antes de empezar. Solo se avanza al siguiente cuando tiene sentido para el paciente.
+
+### Nivel 01 — Dudas rápidas (gratis)
+Vía: WhatsApp. Resolvemos preguntas generales sobre el proceso. Aquí no se valora el caso.
+
+### Nivel 02 — Valoro tu caso (50 €)
+Vía: reunión telemática (videoconsulta). Reviso la documentación y te digo si deberíamos seguir adelante.
+
+### Nivel 03 — Informe pericial (desde 450 €)
+Vía: análisis completo. Si seguimos, redacto el informe pericial firmado, listo para tu abogado o procedimiento.
+
+### Nivel 04 — Defensa en sala (300 €)
+Vía: ratificación judicial. Si el caso va a juicio, ratifico el informe ante el tribunal y respondo al contrainterrogatorio.
+
+Importante: los 50 € de la valoración se descuentan del informe pericial. Si decides seguir adelante tras el nivel 2, el coste efectivo del informe arranca en 450 €.
+
+## 03 — Sobre Clara
+
+Médico especialista en Medicina Física y Rehabilitación, formada en valoración pericial del daño corporal. Miembro de SERMEF, SED y SERI. Ejerce en Valencia.
+
+Su enfoque pericial parte de algo que parece obvio pero no siempre se hace: entender el daño desde la lesión inicial hasta la secuela definitiva. Esa visión clínica completa, unida al rigor técnico, es lo que diferencia un informe que se sostiene de uno que se cae.
+
+## 04 — Preguntas frecuentes
+
+**¿Y si después de la primera valoración no ves futuro a mi caso?**
+Te lo digo claro. No avanzas a un informe que no tiene base, y aquí termina el gasto.
+
+**¿Los 50 € son a cambio de qué exactamente?**
+30 minutos de videollamada con análisis de tu documentación, conclusión clínica y siguiente paso recomendado. Si encargas informe, se te descuentan.
+
+**¿Y si quiero cancelar?**
+Reembolso íntegro o reprogramación gratuita si avisas con más de 12 horas.
+
+**¿Necesito un abogado para encargar el informe?**
+No es imprescindible para la valoración. Para el procedimiento posterior sí lo necesitarás; te indico el momento adecuado.
+
+**¿Mis datos están protegidos?**
+Tratamiento conforme al art. 9 RGPD para datos de salud. No comparto información sin tu consentimiento expreso.
+
+### ¿Qué es un peritaje médico y para qué sirve?
+
+Un peritaje médico es una valoración clínica con finalidad médico-legal realizada por un médico especializado. No se limita a describir una lesión, sino que analiza su evolución, cuantifica las secuelas y determina su impacto real en la funcionalidad, la autonomía y la vida diaria.
+
+El objetivo es ofrecer una valoración clara, rigurosa e imparcial que permita entender qué ha ocurrido y cuáles son sus consecuencias, ya sea en un proceso judicial o en una reclamación extrajudicial.
+
+Como médico perito, traduzco los hallazgos clínicos en conclusiones objetivas y fundamentadas, útiles para la toma de decisiones. Esta valoración resulta clave para establecer tiempos de recuperación, identificar secuelas permanentes y sostener una reclamación con base médica sólida.
+
+Además, el informe puede ser defendido en juicio mediante ratificación, aportando claridad técnica en un entorno donde no siempre se interpreta adecuadamente la información médica.
+
+Cada caso requiere un análisis individualizado, porque solo una valoración precisa permite ofrecer conclusiones fiables y verdaderamente útiles.
+
+### ¿Por qué un médico especialista en Medicina Física y Rehabilitación es el idóneo para realizar un informe de valoración del daño corporal?
+
+La formación durante 4 años de un médico especialista en Rehabilitación se centra en diagnosticar lesiones y enfermedades y analizar cómo afectan a la funcionalidad global de la persona, incluyendo su movilidad, autonomía, capacidad laboral y calidad de vida.
+
+Además, está entrenado en el uso de escalas y pruebas objetivas para medir limitaciones, valorar secuelas permanentes y establecer pronósticos de recuperación.
+
+Su enfoque multidisciplinar le permite integrar conocimientos de varias áreas médicas y traducir los hallazgos clínicos en el impacto real que tienen sobre la vida diaria y social del paciente, lo que resulta fundamental en el ámbito médico-legal.
+
+## CTA final
+
+¿Tienes un caso y no sabes por dónde empezar? La forma más rápida de saber si tu caso es viable es reservar una valoración. 30–45 minutos en videollamada, 50 €, y sales con una respuesta clara.
+
+- Reservar valoración · 50 €: https://cal.eu/clara-vidal-millet-ym8li5/valoracion
+- Antes, una duda rápida por WhatsApp: +34 696 782 485
+
+El WhatsApp es para resolver dudas generales sobre el proceso. La valoración del caso solo se hace en consulta.
+
+---
+
+# Para abogados — Dra. Clara Vidal Millet
+URL: https://draperito.com/abogados
+
+## Hero
+
+Para abogados · despachos · aseguradoras
+
+**Del diagnóstico a la secuela: peritaje médico con defensa en sala.**
+
+Trayectoria clínica completa, trazada al baremo. Visión del daño desde la lesión inicial hasta la secuela definitiva, con disponibilidad para ratificación en sala.
+
+CTA: Reunión profesional · gratuita — https://cal.eu/clara-vidal-millet-ym8li5/despachos
+(Sujeta a verificación de colegiado + despacho.)
+
+### Compromiso de servicio
+
+- Respuesta a encargo: < 48 h
+- Entrega informe: < 3 semanas
+- Ratificación: Comunidad Valenciana
+- Honorarios por escrito: siempre
+
+## 01 — Por qué Dra. Vidal
+
+**Especialista en Rehabilitación y Medicina Física: visión completa del proceso lesional.**
+
+Como médico especialista en Rehabilitación y Medicina Física, dispongo de una formación y experiencia especialmente adecuadas para la valoración del daño corporal. Mi actividad asistencial me permite analizar de forma global todo el proceso lesional y sus posibles secuelas.
+
+En mi práctica clínica realicé 4 años de guardias en traumatología, donde valoré al paciente en la fase aguda tras la lesión. Posteriormente, realizo su seguimiento en consulta de rehabilitación, supervisando la evolución clínica, indicando tratamientos individualizados y controlando el proceso de fisioterapia.
+
+Además, mi trabajo en la unidad del dolor me permite valorar y tratar tanto el dolor agudo como el dolor crónico, incluyendo aquellos casos en los que persisten secuelas tras el tratamiento inicial.
+
+Esta visión integral del proceso, desde el momento de la lesión hasta la estabilización de las secuelas, me permite realizar valoraciones del daño corporal rigurosas, objetivas y fundamentadas en la práctica clínica real.
+
+### Visión integral del proceso
+
+- **Fase aguda**: 4 años de guardias en traumatología. Valoración del paciente inmediatamente tras la lesión.
+- **Evolución clínica**: seguimiento en consulta de rehabilitación. Tratamiento individualizado y supervisión de fisioterapia.
+- **Dolor y secuelas**: trabajo en unidad del dolor. Valoración del dolor agudo y crónico, incluyendo secuelas persistentes.
+- **Estabilización**: valoración objetiva del daño corporal una vez estabilizadas las secuelas.
+
+## 02 — Honorarios orientativos
+
+- **Informe pericial estándar**: desde 450 €. Tras valoración previa de viabilidad. Caso sin complejidades técnicas adicionales.
+- **Ratificación judicial**: 300 €. Sumado al coste del informe. Cubre sala, desplazamiento dentro de la Comunidad Valenciana y preparación.
+- **Acuerdo marco**: negociable. Para despachos con volumen recurrente. Tarifas reducidas y plazos prioritarios.
+
+Presupuesto individualizado por escrito antes de formalizar el encargo. IVA no incluido.
+
+## 03 — Empezar a colaborar
+
+**Reunión profesional inicial gratuita.**
+
+30 minutos para conocernos, revisar el tipo de casos en los que puedo ayudar a tu despacho, y dejar claros los términos de colaboración. Sin compromiso.
+
+- Verificación previa de colegiado ICAV.
+- Acuerdo NDA disponible si lo necesitas.
+- Sin compromiso de encargo posterior.
+
+Reservar: https://cal.eu/clara-vidal-millet-ym8li5/despachos
+Email para despachos: clara@draperito.com
+
+---
+
+# Aviso Legal
+URL: https://draperito.com/aviso-legal
+
+En cumplimiento del artículo 10 de la Ley 34/2002 (LSSI-CE):
+
+- **Titular**: Dra. Clara Vidal Millet (persona física, profesional autónoma).
+- **Profesión**: médica especialista en Medicina Física y Rehabilitación.
+- **Capacitación**: Valoración del Daño Corporal, ICOM Valencia.
+- **Nº colegiada**: 462875302.
+- **NIF**: 48597643T.
+- **Domicilio profesional**: C/ Cirilo Amorós, 57, 46004 Valencia, España.
+- **Email**: clara@draperito.com.
+- **Sitio web**: https://draperito.com.
+- **Sociedades científicas**: SERMEF, SED, SERI.
+
+El sitio tiene finalidad informativa y de presentación de servicios profesionales. La relación profesional médico-paciente se entiende iniciada al contratar y abonar uno de los servicios de valoración.
+
+Contenidos protegidos por derechos de autor. La información publicada no constituye diagnóstico médico ni asesoramiento jurídico. Legislación española aplicable, jurisdicción de los Juzgados y Tribunales de Valencia.
+
+---
+
+# Política de Privacidad
+URL: https://draperito.com/politica-de-privacidad
+
+## Responsable del tratamiento
+Dra. Clara Vidal Millet · NIF 48597643T · C/ Cirilo Amorós, 57, 46004 Valencia · clara@draperito.com. No es obligatoria la designación de DPO conforme al art. 37 RGPD y art. 34 LOPDGDD; el tratamiento es gestionado directamente por la titular.
+
+## Datos que se tratan
+- Reserva de cita (Cal.com): identificativos y de contacto.
+- Consulta médica: datos identificativos, de contacto, **datos de salud** (categoría especial art. 9 RGPD) y, en su caso, datos procesales.
+- Correos electrónicos: lo que el usuario incluya voluntariamente.
+
+## Bases legales
+- Reserva de cita: art. 6.1.b RGPD (medidas precontractuales).
+- Servicio asistencial e informes: art. 6.1.b + **art. 9.2.h RGPD** (asistencia sanitaria por profesional sujeta a secreto).
+- Historia clínica: art. 6.1.c RGPD (Ley 41/2002).
+- Facturación y obligaciones fiscales: art. 6.1.c RGPD.
+- Ratificación judicial: art. 6.1.c y, en su caso, art. 9.2.f RGPD.
+
+## Plazos
+- Historia clínica: mínimo 5 años (Ley 41/2002 art. 17).
+- Facturación: 6 años (Código de Comercio) y 4 años (LGT).
+- Reservas no convertidas: 1 año.
+
+## Encargados del tratamiento
+- Vercel Inc. (EE.UU., DPF / CCT) — alojamiento.
+- Google Ireland Ltd. — correo + videoconsulta (Google Meet), infraestructura europea.
+- Cal.com, Inc. (cal.eu, instancia europea) — reservas.
+
+## Derechos del interesado
+Acceso, rectificación, supresión (con límites de la historia clínica), limitación, oposición, portabilidad, retirada del consentimiento. Para ejercerlos: clara@draperito.com con copia de DNI.
+
+Autoridad de control: Agencia Española de Protección de Datos (AEPD), www.aepd.es.
+
+Medidas: cifrado en tránsito y en reposo, control de acceso con doble factor, secreto profesional médico.
+
+---
+
+# Política de Cookies
+URL: https://draperito.com/politica-de-cookies
+
+**Este sitio web no instala cookies propias de seguimiento, analítica ni publicidad.** No se utiliza Google Analytics, Meta Pixel ni herramientas equivalentes.
+
+Almacenamiento local: una sola entrada de localStorage llamada \`cookie-banner-dismissed\` para recordar el cierre del aviso. No identifica al usuario, no se envía a ningún servidor.
+
+Cookies de terceros: al abrir el modal de reserva, Cal.com (cal.eu) instala sus cookies técnicas/funcionales en su dominio. Más información: https://cal.com/cookie-policy
+
+El bloqueo de cookies de Cal.com puede impedir la reserva de cita.
+
+---
+
+# Términos y Condiciones del Servicio
+URL: https://draperito.com/terminos-y-condiciones
+
+## Objeto
+Contratación de servicios profesionales prestados por Dra. Clara Vidal Millet (colegiada 462875302) a través de https://draperito.com.
+
+## Servicios ofrecidos
+- **Fase 1 — WhatsApp inicial (gratuito)**: orientación breve. No constituye acto médico ni informe.
+- **Fase 2 — Valoración por videoconsulta (50 €)**: 30–45 min en Google Meet. Opinión médica preliminar.
+- **Fase 3 — Informe pericial (desde 450 €)**: documento escrito médico-pericial. Plazo orientativo 15–30 días.
+- **Fase 4 — Ratificación judicial (300 €)**: comparecencia en sede judicial. Incluye desplazamiento dentro de la Comunidad Valenciana.
+
+## Contratación y pago
+Reservas vía Cal.com (cal.eu). En esta fase inicial el pago no se procesa de forma automatizada en la web; la titular contacta al cliente con instrucciones (transferencia bancaria o Bizum) tras la reserva.
+
+## Cancelación
+- Más de 12 h de antelación: reembolso íntegro o reprogramación sin coste.
+- Menos de 12 h o no-show: sin reembolso; reprogramación en una única ocasión sujeta a disponibilidad.
+- Cancelación por la facultativa: nueva fecha o reembolso íntegro.
+
+## Alcance del informe
+El informe es un dictamen médico, no asesoramiento jurídico ni valoración cuantitativa final de la indemnización (que corresponde al letrado y al órgano judicial).
+
+## Confidencialidad
+Información amparada por el secreto profesional médico (Ley 41/2002 + Código de Deontología Médica).
+
+## Responsabilidad
+Cobertura de responsabilidad civil profesional exigida por la colegiación médica. No se responsabiliza de decisiones judiciales, información inexacta del cliente, ni incidencias de plataformas de terceros (Cal.com, Google Meet).
+
+## Legislación y jurisdicción
+Legislación española. Juzgados y Tribunales de Valencia. Resolución de litigios en línea (consumidores): https://ec.europa.eu/consumers/odr
+`;
+
+export async function GET() {
+  return new Response(content, {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=3600, must-revalidate",
+    },
+  });
+}
