@@ -1,0 +1,33 @@
+import type { Metadata } from "next";
+import { Header } from "@/components/shared/Header";
+import { Footer } from "@/components/shared/Footer";
+import { FloatingActions } from "@/components/shared/FloatingActions";
+import { Breadcrumb } from "@/components/abogados/Breadcrumb";
+import { AbogadosHero } from "@/components/abogados/Hero";
+import { WhyClara } from "@/components/abogados/WhyClara";
+import { Fees } from "@/components/abogados/Fees";
+import { StartCollab } from "@/components/abogados/StartCollab";
+
+export const metadata: Metadata = {
+  title: "Para abogados y despachos — Peritaje médico con defensa en sala",
+  description:
+    "Perito médico para abogados, despachos y aseguradoras en Valencia. Visión clínica completa del daño corporal, entrega en < 3 semanas, ratificación en Comunidad Valenciana.",
+  alternates: { canonical: "/abogados" },
+};
+
+export default function AbogadosPage() {
+  return (
+    <>
+      <Header active="abogados" />
+      <main>
+        <Breadcrumb />
+        <AbogadosHero />
+        <WhyClara />
+        <Fees />
+        <StartCollab />
+      </main>
+      <Footer />
+      <FloatingActions />
+    </>
+  );
+}

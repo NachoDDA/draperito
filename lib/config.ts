@@ -1,0 +1,48 @@
+// Site-wide configuration. Single source of truth for contact + booking links.
+
+// WhatsApp — number in international format, no '+' or spaces.
+// Spain +34 696 782 485 → "34696782485"
+export const WHATSAPP_NUMBER = "34696782485";
+export const WHATSAPP_MESSAGE =
+  "Hola Clara, tengo la siguiente duda sobre el proceso ";
+
+export function whatsappUrl(): string {
+  const text = encodeURIComponent(WHATSAPP_MESSAGE);
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+}
+
+// Cal.com — EU instance. We keep both the full URL (for noscript / fallback)
+// and the short calLink (for the modal embed). The embed library appends
+// the calLink to the embedJsUrl origin (cal.eu).
+export const CAL_EMBED_JS_URL = "https://cal.eu/embed/embed.js";
+
+export const CAL_VALORACION_LINK = "clara-vidal-millet-ym8li5/valoracion";
+export const CAL_ABOGADOS_LINK = "clara-vidal-millet-ym8li5/despachos";
+
+export const CAL_VALORACION_URL = `https://cal.eu/${CAL_VALORACION_LINK}`;
+export const CAL_ABOGADOS_URL = `https://cal.eu/${CAL_ABOGADOS_LINK}`;
+
+export function valoracionHref(): string {
+  return CAL_VALORACION_URL || "#reservar";
+}
+
+export function abogadosHref(): string {
+  return CAL_ABOGADOS_URL || "#reunion";
+}
+
+// Email — single corporate address.
+export const EMAIL_CONTACT = "clara@draperito.com";
+
+// Consulta details (footer).
+export const CONSULTA_ADDRESS_LINE1 = "C/ Cirilo Amorós, 57";
+export const CONSULTA_ADDRESS_LINE2 = "46004 Valencia";
+
+// Practitioner identity.
+export const COLEGIADO_NUM = "462875302";
+export const COLEGIO = "ICOM Valencia";
+
+// Social links.
+export const LINKEDIN_URL = "https://www.linkedin.com/in/claravidalmillet/";
+
+// Asset paths (served from /public).
+export const PORTRAIT_IMAGE = "/clara-portrait.jpg";

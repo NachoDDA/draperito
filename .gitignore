@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editor / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# logs / dumps that shouldn't slip in
+*.log
+*.pid
+*.seed
+*.dump

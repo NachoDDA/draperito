@@ -1,26 +1,256 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #faf8f4;
+  --bg-alt: #f3f0e8;
+  --ink: #13233a;
+  --ink-soft: #2c3e56;
+  --text: #1f2937;
+  --text-mute: #5b6778;
+  --text-quiet: #8a93a1;
+  --line: #e4dfd5;
+  --line-soft: #eeeae1;
+  --accent: #b8664b;
+  --accent-ink: #8a4a34;
+  --ok: #2f6b4f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--bg);
+  --color-paper-alt: var(--bg-alt);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-body: var(--text);
+  --color-mute: var(--text-mute);
+  --color-quiet: var(--text-quiet);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-ok: var(--ok);
+
+  --font-serif: var(--font-newsreader);
+  --font-sans: var(--font-public-sans);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Element base styles — kept minimal so Tailwind utilities can always override.
+   Tailwind's preflight already handles a{color:inherit}, margin/padding resets,
+   and box-sizing — we only add things that aren't covered. */
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-family: var(--font-public-sans), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  min-height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.font-serif {
+  font-family: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.font-mono {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+  font-weight: 500;
+}
+
+.eyebrow-on-dark {
+  color: #9fa9ba;
+}
+
+.eyebrow-accent {
+  color: var(--accent);
+}
+
+.verify {
+  background: rgba(184, 102, 75, 0.08);
+  color: var(--accent-ink);
+  border: 1px dashed rgba(184, 102, 75, 0.4);
+  padding: 1px 6px;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+
+.verify-on-dark {
+  color: #fff;
+  background: rgba(229, 201, 189, 0.1);
+  border: 1px dashed rgba(229, 201, 189, 0.3);
+}
+
+.wrap {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Long-form typography for legal pages */
+.legal-prose h2 {
+  font-family: var(--font-newsreader), Georgia, serif;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-top: 40px;
+  margin-bottom: 14px;
+}
+
+.legal-prose h3 {
+  font-family: var(--font-newsreader), Georgia, serif;
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+.legal-prose p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.legal-prose ul,
+.legal-prose ol {
+  margin: 0 0 14px 20px;
+  padding: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.legal-prose li {
+  margin-bottom: 6px;
+}
+
+.legal-prose a {
+  color: var(--accent-ink);
+  border-bottom: 1px solid var(--accent-ink);
+  padding-bottom: 1px;
+  transition: opacity 0.15s;
+}
+
+.legal-prose a:hover {
+  opacity: 0.7;
+}
+
+.legal-prose strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.legal-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+.legal-prose th,
+.legal-prose td {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal-prose th {
+  background: var(--bg-alt);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.legal-prose hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 32px 0;
+}
+
+.legal-prose code {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-size: 13px;
+  background: var(--bg-alt);
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+@media (min-width: 768px) {
+  .wrap {
+    padding-left: 32px;
+    padding-right: 32px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (min-width: 1024px) {
+  .wrap {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+/* Scroll-driven reveal — modern CSS Scroll Animations API.
+   Browsers without support (older Safari, Firefox) ignore the
+   animation-timeline property; the element stays at its final state. */
+@keyframes cvm-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.reveal {
+  animation: cvm-reveal both linear;
+  animation-timeline: view();
+  animation-range: entry cover 25%;
+}
+
+.reveal-stagger > * {
+  animation: cvm-reveal both linear;
+  animation-timeline: view();
+  animation-range: entry cover 25%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-stagger > * {
+    animation: none !important;
+  }
 }
