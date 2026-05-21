@@ -14,7 +14,10 @@ export function whatsappUrl(): string {
 // Cal.com — EU instance. We keep both the full URL (for noscript / fallback)
 // and the short calLink (for the modal embed). The embed library appends
 // the calLink to the embedJsUrl origin (cal.eu).
-export const CAL_EMBED_JS_URL = "https://cal.eu/embed/embed.js";
+// Use the canonical www. host directly — `cal.eu` 301s to `www.cal.eu`,
+// and CSP checks the redirect target, so we'd get blocked on every load
+// if we shipped the bare-domain URL.
+export const CAL_EMBED_JS_URL = "https://www.cal.eu/embed/embed.js";
 
 export const CAL_VALORACION_LINK = "clara-vidal-millet-ym8li5/valoracion";
 export const CAL_ABOGADOS_LINK = "clara-vidal-millet-ym8li5/despachos";

@@ -18,7 +18,9 @@ const csp = [
   "default-src 'self'",
   // Next.js hydration + Cal embed JS. 'unsafe-inline' required by Next 16
   // static builds. 'unsafe-eval' required by Cal embed runtime.
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cal.eu https://app.cal.eu",
+  // *.cal.eu wildcard covers www.cal.eu (where embed.js lives), app.cal.eu
+  // (where the booking iframe lives) and any future subdomain Cal uses.
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.cal.eu",
   // Tailwind v4 inlines a few style attributes; Google Fonts is the CSS host.
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   // Webfont binaries.
@@ -26,9 +28,9 @@ const csp = [
   // Cal.com avatars + future images. data: kept for inline SVG.
   "img-src 'self' data: https:",
   // The Cal.com booking modal renders an iframe from app.cal.eu.
-  "frame-src https://cal.eu https://app.cal.eu",
-  // Network calls (Cal embed talks back to cal.eu).
-  "connect-src 'self' https://cal.eu https://app.cal.eu",
+  "frame-src https://*.cal.eu",
+  // Network calls (Cal embed talks back to www/app subdomains).
+  "connect-src 'self' https://*.cal.eu",
   "form-action 'self'",
   // No one should be able to iframe THIS site — clickjacking defence.
   "frame-ancestors 'none'",

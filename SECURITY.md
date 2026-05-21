@@ -35,7 +35,7 @@ This document records what was checked, what was fixed, and what residual risk r
 - **No CSRF surface.** No forms, no state-changing endpoints.
 - **No SQL/SSRF/path-traversal vectors.** No server runtime.
 - **HTTPS-only enforced**: HSTS `max-age=31536000; includeSubDomains` + CSP `upgrade-insecure-requests`.
-- **Third-party origins are explicit.** CSP only allows scripts/iframes from `cal.eu`, `app.cal.eu`, plus Google Fonts. Anything else fails closed.
+- **Third-party origins are explicit.** CSP only allows scripts/iframes from `*.cal.eu` (Cal.com EU instance — covers `www.cal.eu` for embed.js and `app.cal.eu` for the booking iframe), plus Google Fonts. Anything else fails closed.
 
 ### Residual risk (accepted, with notes)
 
