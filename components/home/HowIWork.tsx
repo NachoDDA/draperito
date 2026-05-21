@@ -47,7 +47,7 @@ export function HowIWork() {
       <div className="wrap py-16 md:py-24" id="reservar">
         <Eyebrow className="mb-3.5">02 — Cómo trabajo tu caso</Eyebrow>
         <h2
-          className="font-serif max-w-[720px] mb-2"
+          className="font-serif text-ink max-w-[720px] mb-2"
           style={{
             fontSize: "clamp(26px, 4.2vw, 40px)",
             letterSpacing: "-0.02em",

@@ -21,7 +21,7 @@ export function StartCollab() {
           <div>
             <Eyebrow className="mb-3.5">03 — Empezar a colaborar</Eyebrow>
             <h2
-              className="font-serif mb-5"
+              className="font-serif text-ink mb-5"
               style={{
                 fontSize: "clamp(24px, 3.6vw, 36px)",
                 letterSpacing: "-0.02em",

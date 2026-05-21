@@ -29,7 +29,7 @@ export function FAQ() {
       <div className="wrap py-16 md:py-24">
         <Eyebrow className="mb-3.5">04 — Antes de reservar</Eyebrow>
         <h2
-          className="font-serif max-w-[760px] mb-12"
+          className="font-serif text-ink max-w-[760px] mb-12"
           style={{
             fontSize: "clamp(28px, 4.4vw, 40px)",
             letterSpacing: "-0.02em",

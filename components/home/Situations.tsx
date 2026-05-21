@@ -61,7 +61,7 @@ export function Situations() {
             01 — Si te encuentras en una de estas situaciones
           </Eyebrow>
           <h2
-            className="font-serif"
+            className="font-serif text-ink"
             style={{
               fontSize: "clamp(26px, 4.2vw, 40px)",
               letterSpacing: "-0.02em",

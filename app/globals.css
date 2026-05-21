@@ -53,7 +53,8 @@ h1,
 h2,
 h3,
 h4 {
-  color: var(--ink);
+  /* No `color` here — utilities like text-ink / text-white must win.
+     Headings explicitly set their own colour via Tailwind classes. */
   letter-spacing: -0.01em;
   font-weight: 400;
 }

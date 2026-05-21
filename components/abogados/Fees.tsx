@@ -24,7 +24,7 @@ export function Fees() {
       <div className="wrap py-16 md:py-[88px]">
         <Eyebrow className="mb-3.5">02 — Honorarios orientativos</Eyebrow>
         <h2
-          className="font-serif mb-8 max-w-[720px]"
+          className="font-serif text-ink mb-8 max-w-[720px]"
           style={{
             fontSize: "clamp(24px, 4vw, 38px)",
             letterSpacing: "-0.02em",

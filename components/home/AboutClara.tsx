@@ -1,16 +1,21 @@
 import { Eyebrow } from "@/components/shared/Eyebrow";
 import { Portrait } from "@/components/shared/Portrait";
+import { PORTRAIT_IMAGE } from "@/lib/config";
 
 export function AboutClara() {
   return (
     <section id="sobre" className="border-b border-line reveal">
       <div className="wrap py-16 md:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-[72px] items-center">
-          <Portrait height={420} caption="Entorno de consulta · pendiente" />
+          <Portrait
+            height={420}
+            src={PORTRAIT_IMAGE}
+            alt="Dra. Clara Vidal Millet"
+          />
           <div>
             <Eyebrow className="mb-3.5">03 — Sobre Clara</Eyebrow>
             <h2
-              className="font-serif mb-6"
+              className="font-serif text-ink mb-6"
               style={{
                 fontSize: "clamp(24px, 3.6vw, 36px)",
                 letterSpacing: "-0.02em",

@@ -25,7 +25,7 @@ export function WhyClara() {
       <div className="wrap py-16 md:py-[88px]">
         <Eyebrow className="mb-3.5">01 — Por qué Dra. Vidal</Eyebrow>
         <h2
-          className="font-serif max-w-[880px] mb-9 leading-[1.08]"
+          className="font-serif text-ink max-w-[880px] mb-9 leading-[1.08]"
           style={{
             fontSize: "clamp(26px, 4.2vw, 40px)",
             letterSpacing: "-0.02em",
