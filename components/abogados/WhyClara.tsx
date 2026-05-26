@@ -3,7 +3,7 @@ import { Eyebrow } from "@/components/shared/Eyebrow";
 const PHASES = [
   {
     t: "Fase aguda",
-    d: "4 años de guardias en traumatología. Valoración del paciente inmediatamente tras la lesión.",
+    d: "Guardias en traumatología. Valoración del paciente inmediatamente tras la lesión.",
   },
   {
     t: "Evolución clínica",
@@ -34,37 +34,29 @@ export function WhyClara() {
           Especialista en Rehabilitación y Medicina Física:
           <br />
           <em className="italic" style={{ color: "var(--accent-ink)" }}>
-            visión completa del proceso lesional.
+            visión completa del proceso lesional
           </em>
         </h2>
         <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-start">
           <div className="flex flex-col gap-[18px]">
             <p className="text-base text-body leading-[1.65]">
-              Como médico especialista en Rehabilitación y Medicina Física,
-              dispongo de una formación y experiencia especialmente adecuadas
-              para la valoración del daño corporal. Mi actividad asistencial me
-              permite analizar de forma global todo el proceso lesional y sus
-              posibles secuelas.
-            </p>
-            <p className="text-base text-body leading-[1.65]">
-              En mi práctica clínica realicé{" "}
+              En mi práctica clínica he realizado{" "}
               <strong className="text-ink font-semibold">
-                4 años de guardias en traumatología
+                guardias de traumatología
               </strong>
-              , donde valoré al paciente en la fase aguda tras la lesión.
-              Posteriormente, realizo su seguimiento en consulta de
-              rehabilitación, supervisando la evolución clínica, indicando
-              tratamientos individualizados y controlando el proceso de
-              fisioterapia.
+              , donde he valorado al paciente en la fase aguda tras la lesión.
+              Actualmente, realizo su seguimiento en consulta de rehabilitación,
+              supervisando la evolución clínica, indicando tratamientos
+              individualizados y controlando el proceso de fisioterapia.
             </p>
             <p className="text-base text-body leading-[1.65]">
-              Además, mi trabajo en la{" "}
+              Además, lo compagino trabajando en la{" "}
               <strong className="text-ink font-semibold">
                 unidad del dolor
-              </strong>{" "}
-              me permite valorar y tratar tanto el dolor agudo como el dolor
-              crónico, incluyendo aquellos casos en los que persisten secuelas
-              tras el tratamiento inicial.
+              </strong>
+              , lo que me permite valorar y tratar tanto el dolor agudo como el
+              dolor crónico, incluyendo aquellos casos en los que persisten
+              secuelas tras el tratamiento inicial.
             </p>
             <p className="text-base text-body leading-[1.65]">
               Esta visión integral del proceso, desde el momento de la lesión

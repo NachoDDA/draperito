@@ -31,7 +31,7 @@ export function StartCollab() {
               Reunión profesional inicial
               <br />
               <em className="italic" style={{ color: "var(--accent-ink)" }}>
-                gratuita.
+                gratuita
               </em>
             </h2>
             <p className="text-base text-mute leading-[1.6] mb-7">

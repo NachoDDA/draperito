@@ -7,7 +7,7 @@ const SHORT = [
   },
   {
     q: "¿Los 50 € son a cambio de qué exactamente?",
-    a: "30 minutos de videollamada con análisis de tu documentación, conclusión clínica y siguiente paso recomendado. Si encargas informe, se te descuentan.",
+    a: "20 minutos de videollamada con análisis de tu documentación, conclusión clínica y siguiente paso recomendado. Si encargas informe, se te descuentan.",
   },
   {
     q: "¿Y si quiero cancelar?",
@@ -36,7 +36,7 @@ export function FAQ() {
             lineHeight: 1.1,
           }}
         >
-          Preguntas frecuentes.
+          Preguntas frecuentes
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-line">

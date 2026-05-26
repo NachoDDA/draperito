@@ -19,7 +19,7 @@ export function FinalCTA() {
             letterSpacing: "-0.02em",
           }}
         >
-          ¿Tienes un caso y no sabes
+          ¿Tienes una lesión y no sabes
           <br className="hidden sm:block" /> por dónde empezar?
         </h2>
         <p
@@ -27,7 +27,7 @@ export function FinalCTA() {
           style={{ color: "#B8C0CE" }}
         >
           La forma más rápida de saber si tu caso es viable es reservar una
-          valoración. 30–45 minutos en videollamada, 50 €, y sales con una
+          valoración. 20 minutos en videollamada, 50 €, y sales con una
           respuesta clara.
         </p>
         <div className="flex flex-col sm:flex-row justify-center gap-3 mt-9">

@@ -3,13 +3,13 @@ import { Eyebrow } from "@/components/shared/Eyebrow";
 const FEES = [
   {
     t: "Informe pericial estándar",
-    p: "Desde 450 €",
+    p: "Desde 500 €",
     d: "Tras valoración previa de viabilidad. Caso sin complejidades técnicas adicionales.",
   },
   {
     t: "Ratificación judicial",
     p: "300 €",
-    d: "Sumado al coste del informe. Cubre sala, desplazamiento dentro de CV y preparación.",
+    d: "Cubre ratificación, desplazamiento dentro de la Comunidad Valenciana (<45 min) y preparación.",
   },
   {
     t: "Acuerdo marco",
@@ -30,7 +30,7 @@ export function Fees() {
             letterSpacing: "-0.02em",
           }}
         >
-          Tarifas profesionales.
+          Tarifas profesionales
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {FEES.map((c) => (

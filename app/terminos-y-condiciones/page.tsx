@@ -47,14 +47,14 @@ export default function TerminosPage() {
 
       <h3>Fase 2 — Valoración médica por videoconsulta — 50 €</h3>
       <p>
-        Consulta de aproximadamente 30–45 minutos a través de Google Meet, en
-        la que la facultativa revisa la documentación clínica, explora
+        Consulta de aproximadamente 20 minutos a través de Google Meet, en la
+        que la facultativa revisa la documentación clínica, explora
         funcionalmente al paciente y emite una{" "}
         <strong>opinión médica preliminar</strong> sobre la viabilidad de un
         informe pericial. No incluye informe escrito.
       </p>
 
-      <h3>Fase 3 — Informe pericial médico — desde 450 €</h3>
+      <h3>Fase 3 — Informe pericial médico — desde 500 €</h3>
       <p>
         Elaboración de informe médico-pericial escrito, conforme al baremo
         aplicable y a la metodología de valoración del daño corporal. El

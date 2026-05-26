@@ -30,9 +30,9 @@ export function Hero() {
               ¿Has sufrido una lesión?
               <br />
               <em className="italic" style={{ color: "var(--accent-ink)" }}>
-                Valoramos sus secuelas
+                Valoramos tus secuelas
               </em>
-              <br />y su impacto real en tu vida.
+              <br />y el impacto real en tu vida.
             </h1>
             <p className="text-mute mt-6 md:mt-7 max-w-[560px] text-base md:text-[18px] leading-[1.55]">
               Perito con nº de colegiado{" "}

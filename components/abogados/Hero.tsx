@@ -39,9 +39,9 @@ export function AbogadosHero() {
               className="text-base md:text-[18px] mt-6 md:mt-7 max-w-[620px] leading-[1.55]"
               style={{ color: "#B8C0CE" }}
             >
-              Trayectoria clínica completa, trazada al baremo. Visión del daño
-              desde la lesión inicial hasta la secuela definitiva, con
-              disponibilidad para ratificación en sala.
+              Informes de peritaje y ratificación del dictamen pericial.
+              Trayectoria clínica completa, trazada al baremo, con visión del
+              daño desde la lesión inicial hasta la secuela definitiva.
             </p>
             <div className="flex flex-wrap gap-3 mt-9 md:mt-10">
               <BookingCTA

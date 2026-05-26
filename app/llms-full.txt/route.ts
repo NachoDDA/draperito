@@ -13,7 +13,7 @@ URL: https://draperito.com/
 
 Perito médico · Valencia
 
-**¿Has sufrido una lesión? Valoramos sus secuelas y su impacto real en tu vida.**
+**¿Has sufrido una lesión? Valoramos tus secuelas y el impacto real en tu vida.**
 
 Perito con nº de colegiado 462875302 con capacitación en Valoración del Daño Corporal por el Ilustre Colegio Oficial de Médicos de Valencia.
 
@@ -36,27 +36,22 @@ Coche, moto, atropello o caída del transporte público. Tienes lesiones, partes
 - Cuantifico tus lesiones y secuelas.
 - Reviso la oferta antes de firmar.
 - Documento técnico para tu reclamación.
-- Marco normativo: Ley 35/2015 · Ley 5/2025 · baremo 2026.
 
-### ¿Has tenido un accidente laboral?
+### ¿Presentas secuelas que te limitan en el día a día?
 Secuelas que limitan tu actividad, o discrepancia con la mutua sobre el alta o el grado de incapacidad.
 - Valoración del daño y limitaciones reales.
-- Apoyo médico para incapacidad o reclamación.
-- Marco normativo: RDL 8/2015 · baremo orientativo del Tribunal Supremo.
 
 ### Tu aseguradora ofrece menos de lo que te corresponde
 Has recibido una propuesta que no cuadra con la gravedad real de tus lesiones, o llevas meses sin respuesta clara. Quieres saber qué pedir y por qué.
 - Análisis crítico de la oferta recibida.
 - Cifra independiente apoyada en baremo.
 - Argumentación técnica para negociar.
-- Vía extrajudicial y judicial.
 
 ### Tienes ya un informe que no te convence
 Te han hecho una pericial que minimiza el daño o no recoge tu situación. Quieres una segunda lectura técnica.
 - Revisión clínica del informe adverso.
 - Identificación de errores u omisiones.
 - Contrainforme listo para procedimiento.
-- Informe pericial contradictorio.
 
 ## 02 — Cómo trabajo tu caso: cuatro niveles, sin sorpresas económicas
 
@@ -66,21 +61,25 @@ Cada paso tiene un coste claro antes de empezar. Solo se avanza al siguiente cua
 Vía: WhatsApp. Resolvemos preguntas generales sobre el proceso. Aquí no se valora el caso.
 
 ### Nivel 02 — Valoro tu caso (50 €)
-Vía: reunión telemática (videoconsulta). Reviso la documentación y te digo si deberíamos seguir adelante.
+Vía: reunión telemática (videoconsulta). Consulta de valoración de 20 minutos con la Dra. Clara Vidal Millet. Esta valoración tiene un coste de 50 € (se descuentan del informe si finalmente se realiza).
 
-### Nivel 03 — Informe pericial (desde 450 €)
+### Nivel 03 — Informe pericial (desde 500 €)
 Vía: análisis completo. Si seguimos, redacto el informe pericial firmado, listo para tu abogado o procedimiento.
 
 ### Nivel 04 — Defensa en sala (300 €)
 Vía: ratificación judicial. Si el caso va a juicio, ratifico el informe ante el tribunal y respondo al contrainterrogatorio.
 
-Importante: los 50 € de la valoración se descuentan del informe pericial. Si decides seguir adelante tras el nivel 2, el coste efectivo del informe arranca en 450 €.
+Importante: los 50 € de la valoración se descontarían del precio del informe pericial si decidimos seguir adelante.
 
 ## 03 — Sobre Clara
 
 Médico especialista en Medicina Física y Rehabilitación, formada en valoración pericial del daño corporal. Miembro de SERMEF, SED y SERI. Ejerce en Valencia.
 
-Su enfoque pericial parte de algo que parece obvio pero no siempre se hace: entender el daño desde la lesión inicial hasta la secuela definitiva. Esa visión clínica completa, unida al rigor técnico, es lo que diferencia un informe que se sostiene de uno que se cae.
+En mi práctica clínica he realizado guardias de traumatología, donde he valorado al paciente en la fase aguda tras la lesión. Actualmente, realizo su seguimiento en consulta de rehabilitación, supervisando la evolución clínica, indicando tratamientos individualizados y controlando el proceso de fisioterapia.
+
+Además, lo compagino trabajando en la unidad del dolor, lo que me permite valorar y tratar tanto el dolor agudo como el dolor crónico, incluyendo aquellos casos en los que persisten secuelas tras el tratamiento inicial.
+
+Esta visión integral del proceso, desde el momento de la lesión hasta la estabilización de las secuelas, me permite realizar valoraciones del daño corporal rigurosas, objetivas y fundamentadas en la práctica clínica real.
 
 ## 04 — Preguntas frecuentes
 
@@ -88,7 +87,7 @@ Su enfoque pericial parte de algo que parece obvio pero no siempre se hace: ente
 Te lo digo claro. No avanzas a un informe que no tiene base, y aquí termina el gasto.
 
 **¿Los 50 € son a cambio de qué exactamente?**
-30 minutos de videollamada con análisis de tu documentación, conclusión clínica y siguiente paso recomendado. Si encargas informe, se te descuentan.
+20 minutos de videollamada con análisis de tu documentación, conclusión clínica y siguiente paso recomendado. Si encargas informe, se te descuentan.
 
 **¿Y si quiero cancelar?**
 Reembolso íntegro o reprogramación gratuita si avisas con más de 12 horas.
@@ -121,7 +120,7 @@ Su enfoque multidisciplinar le permite integrar conocimientos de varias áreas m
 
 ## CTA final
 
-¿Tienes un caso y no sabes por dónde empezar? La forma más rápida de saber si tu caso es viable es reservar una valoración. 30–45 minutos en videollamada, 50 €, y sales con una respuesta clara.
+¿Tienes una lesión y no sabes por dónde empezar? La forma más rápida de saber si tu caso es viable es reservar una valoración. 20 minutos en videollamada, 50 €, y sales con una respuesta clara.
 
 - Reservar valoración · 50 €: https://cal.eu/clara-vidal-millet-ym8li5/valoracion
 - Antes, una duda rápida por WhatsApp: +34 696 782 485
@@ -139,7 +138,7 @@ Para abogados · despachos · aseguradoras
 
 **Del diagnóstico a la secuela: peritaje médico con defensa en sala.**
 
-Trayectoria clínica completa, trazada al baremo. Visión del daño desde la lesión inicial hasta la secuela definitiva, con disponibilidad para ratificación en sala.
+Informes de peritaje y ratificación del dictamen pericial. Trayectoria clínica completa, trazada al baremo, con visión del daño desde la lesión inicial hasta la secuela definitiva.
 
 CTA: Reunión profesional · gratuita — https://cal.eu/clara-vidal-millet-ym8li5/despachos
 (Sujeta a verificación de colegiado + despacho.)
@@ -155,25 +154,23 @@ CTA: Reunión profesional · gratuita — https://cal.eu/clara-vidal-millet-ym8l
 
 **Especialista en Rehabilitación y Medicina Física: visión completa del proceso lesional.**
 
-Como médico especialista en Rehabilitación y Medicina Física, dispongo de una formación y experiencia especialmente adecuadas para la valoración del daño corporal. Mi actividad asistencial me permite analizar de forma global todo el proceso lesional y sus posibles secuelas.
+En mi práctica clínica he realizado guardias de traumatología, donde he valorado al paciente en la fase aguda tras la lesión. Actualmente, realizo su seguimiento en consulta de rehabilitación, supervisando la evolución clínica, indicando tratamientos individualizados y controlando el proceso de fisioterapia.
 
-En mi práctica clínica realicé 4 años de guardias en traumatología, donde valoré al paciente en la fase aguda tras la lesión. Posteriormente, realizo su seguimiento en consulta de rehabilitación, supervisando la evolución clínica, indicando tratamientos individualizados y controlando el proceso de fisioterapia.
-
-Además, mi trabajo en la unidad del dolor me permite valorar y tratar tanto el dolor agudo como el dolor crónico, incluyendo aquellos casos en los que persisten secuelas tras el tratamiento inicial.
+Además, lo compagino trabajando en la unidad del dolor, lo que me permite valorar y tratar tanto el dolor agudo como el dolor crónico, incluyendo aquellos casos en los que persisten secuelas tras el tratamiento inicial.
 
 Esta visión integral del proceso, desde el momento de la lesión hasta la estabilización de las secuelas, me permite realizar valoraciones del daño corporal rigurosas, objetivas y fundamentadas en la práctica clínica real.
 
 ### Visión integral del proceso
 
-- **Fase aguda**: 4 años de guardias en traumatología. Valoración del paciente inmediatamente tras la lesión.
+- **Fase aguda**: guardias en traumatología. Valoración del paciente inmediatamente tras la lesión.
 - **Evolución clínica**: seguimiento en consulta de rehabilitación. Tratamiento individualizado y supervisión de fisioterapia.
 - **Dolor y secuelas**: trabajo en unidad del dolor. Valoración del dolor agudo y crónico, incluyendo secuelas persistentes.
 - **Estabilización**: valoración objetiva del daño corporal una vez estabilizadas las secuelas.
 
 ## 02 — Honorarios orientativos
 
-- **Informe pericial estándar**: desde 450 €. Tras valoración previa de viabilidad. Caso sin complejidades técnicas adicionales.
-- **Ratificación judicial**: 300 €. Sumado al coste del informe. Cubre sala, desplazamiento dentro de la Comunidad Valenciana y preparación.
+- **Informe pericial estándar**: desde 500 €. Tras valoración previa de viabilidad. Caso sin complejidades técnicas adicionales.
+- **Ratificación judicial**: 300 €. Cubre ratificación, desplazamiento dentro de la Comunidad Valenciana (<45 min) y preparación.
 - **Acuerdo marco**: negociable. Para despachos con volumen recurrente. Tarifas reducidas y plazos prioritarios.
 
 Presupuesto individualizado por escrito antes de formalizar el encargo. IVA no incluido.
@@ -272,8 +269,8 @@ Contratación de servicios profesionales prestados por Dra. Clara Vidal Millet (
 
 ## Servicios ofrecidos
 - **Fase 1 — WhatsApp inicial (gratuito)**: orientación breve. No constituye acto médico ni informe.
-- **Fase 2 — Valoración por videoconsulta (50 €)**: 30–45 min en Google Meet. Opinión médica preliminar.
-- **Fase 3 — Informe pericial (desde 450 €)**: documento escrito médico-pericial. Plazo orientativo 15–30 días.
+- **Fase 2 — Valoración por videoconsulta (50 €)**: 20 min en Google Meet. Opinión médica preliminar.
+- **Fase 3 — Informe pericial (desde 500 €)**: documento escrito médico-pericial. Plazo orientativo 15–30 días.
 - **Fase 4 — Ratificación judicial (300 €)**: comparecencia en sede judicial. Incluye desplazamiento dentro de la Comunidad Valenciana.
 
 ## Contratación y pago

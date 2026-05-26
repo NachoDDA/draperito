@@ -15,8 +15,8 @@ const content = `# Dra. Clara Vidal Millet
 
 Servicios principales:
 - Dudas iniciales por WhatsApp (gratuito)
-- Valoración pericial por videoconsulta (50 €, 30–45 min)
-- Informe pericial médico escrito (desde 450 €)
+- Valoración pericial por videoconsulta (50 €, 20 min)
+- Informe pericial médico escrito (desde 500 €)
 - Ratificación judicial del informe (300 €)
 - Reunión profesional gratuita para abogados y despachos
 
@@ -34,7 +34,7 @@ Servicios principales:
 
 ## Especialidad y enfoque
 
-Medicina Física y Rehabilitación con capacitación pericial. Trayectoria: 4 años de guardias en traumatología (fase aguda), consulta de rehabilitación (evolución clínica), unidad del dolor (dolor y secuelas), estabilización. Esa visión integral —de la lesión inicial a la secuela definitiva— es lo que diferencia un informe pericial que se sostiene en sala. Miembro de SERMEF, SED, SERI.
+Medicina Física y Rehabilitación con capacitación pericial. Trayectoria: guardias en traumatología (fase aguda), consulta de rehabilitación (evolución clínica), unidad del dolor (dolor y secuelas), estabilización. Esa visión integral —de la lesión inicial a la secuela definitiva— es lo que diferencia un informe pericial que se sostiene en sala. Miembro de SERMEF, SED, SERI.
 
 ## Marco normativo aplicable
 

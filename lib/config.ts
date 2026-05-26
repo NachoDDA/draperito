@@ -48,7 +48,8 @@ export const COLEGIO = "ICOM Valencia";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/claravidalmillet/";
 
 // Asset paths (served from /public).
-export const PORTRAIT_IMAGE = "/clara-portrait.jpg";
+export const PORTRAIT_IMAGE = "/clara-portrait.jpg"; // hero portrait
+export const PORTRAIT_IMAGE_SOBRE = "/clara-portrait-2.jpg"; // Sobre Clara portrait
 
 // LLM-discoverability — markdown alternate exposed via <link rel="alternate">.
 // Spread this into each page's `alternates.types` because Next.js metadata

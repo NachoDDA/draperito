@@ -13,17 +13,14 @@ const SITUATIONS = [
       "Reviso la oferta antes de firmar",
       "Documento técnico para tu reclamación",
     ],
-    law: "Ley 35/2015 · Ley 5/2025 · baremo 2026",
   },
   {
     ic: "briefcase" as const,
-    t: "¿Has tenido un accidente laboral?",
+    t: "¿Presentas secuelas que te limitan en el día a día?",
     d: "Secuelas que limitan tu actividad, o discrepancia con la mutua sobre el alta o el grado de incapacidad.",
     bullets: [
       "Valoración del daño y limitaciones reales",
-      "Apoyo médico para incapacidad o reclamación",
     ],
-    law: "RDL 8/2015 · baremo orientativo (TS)",
   },
   {
     ic: "shield" as const,
@@ -34,7 +31,6 @@ const SITUATIONS = [
       "Cifra independiente apoyada en baremo",
       "Argumentación técnica para negociar",
     ],
-    law: "Vía extrajudicial y judicial",
   },
   {
     ic: "eye" as const,
@@ -45,7 +41,6 @@ const SITUATIONS = [
       "Identificación de errores u omisiones",
       "Contrainforme listo para procedimiento",
     ],
-    law: "Informe pericial contradictorio",
   },
 ];
 
@@ -68,10 +63,10 @@ export function Situations() {
               lineHeight: 1.1,
             }}
           >
-            Cuatro situaciones frecuentes.
+            Cuatro situaciones frecuentes
             <br />
             <em className="italic" style={{ color: "var(--accent-ink)" }}>
-              Comprueba si estás en una de ellas.
+              Comprueba si estás en una de ellas
             </em>
           </h2>
         </div>
@@ -113,11 +108,6 @@ export function Situations() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-auto pt-4 border-t border-line-soft">
-                <span className="font-mono text-[10px] text-mute tracking-[0.06em]">
-                  {a.law.toUpperCase()}
-                </span>
-              </div>
             </a>
           ))}
         </div>

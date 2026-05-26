@@ -1,6 +1,6 @@
 import { Eyebrow } from "@/components/shared/Eyebrow";
 import { Portrait } from "@/components/shared/Portrait";
-import { PORTRAIT_IMAGE } from "@/lib/config";
+import { PORTRAIT_IMAGE_SOBRE } from "@/lib/config";
 
 export function AboutClara() {
   return (
@@ -9,7 +9,7 @@ export function AboutClara() {
         <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-[72px] items-center">
           <Portrait
             height={420}
-            src={PORTRAIT_IMAGE}
+            src={PORTRAIT_IMAGE_SOBRE}
             alt="Dra. Clara Vidal Millet"
           />
           <div>
@@ -23,17 +23,26 @@ export function AboutClara() {
               }}
             >
               Médico especialista en Medicina Física y Rehabilitación, formada
-              en valoración pericial del daño corporal.
+              en valoración pericial del daño corporal
             </h2>
             <p className="text-base text-mute leading-[1.65] mb-4">
-              Miembro de SERMEF, SED y SERI. Ejerce en Valencia. Su enfoque
-              pericial parte de algo que parece obvio pero no siempre se hace:
-              entender el daño desde la lesión inicial hasta la secuela
-              definitiva.
+              En mi práctica clínica he realizado guardias de traumatología,
+              donde he valorado al paciente en la fase aguda tras la lesión.
+              Actualmente, realizo su seguimiento en consulta de rehabilitación,
+              supervisando la evolución clínica, indicando tratamientos
+              individualizados y controlando el proceso de fisioterapia.
+            </p>
+            <p className="text-base text-mute leading-[1.65] mb-4">
+              Además, lo compagino trabajando en la unidad del dolor, lo que me
+              permite valorar y tratar tanto el dolor agudo como el dolor
+              crónico, incluyendo aquellos casos en los que persisten secuelas
+              tras el tratamiento inicial.
             </p>
             <p className="text-base text-mute leading-[1.65]">
-              Esa visión clínica completa, unida al rigor técnico, es lo que
-              diferencia un informe que se sostiene de uno que se cae.
+              Esta visión integral del proceso, desde el momento de la lesión
+              hasta la estabilización de las secuelas, me permite realizar
+              valoraciones del daño corporal rigurosas, objetivas y
+              fundamentadas en la práctica clínica real.
             </p>
           </div>
         </div>

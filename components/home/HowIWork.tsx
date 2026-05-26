@@ -16,7 +16,7 @@ const STEPS = [
     n: "02",
     t: "Valoro tu caso",
     via: "Reunión telemática",
-    desc: "Reviso la documentación y te digo si deberíamos seguir adelante.",
+    desc: "Consulta de valoración de 20 minutos con la Dra. Clara Vidal Millet. Esta valoración tiene un coste de 50 € (se descuentan del informe si finalmente se realiza).",
     price: "50 €",
     highlight: true,
   },
@@ -25,7 +25,7 @@ const STEPS = [
     t: "Informe pericial",
     via: "Análisis completo",
     desc: "Si seguimos, redacto el informe pericial firmado, listo para tu abogado o procedimiento.",
-    price: "Desde 450 €*",
+    price: "Desde 500 €*",
     highlight: false,
   },
   {
@@ -53,7 +53,7 @@ export function HowIWork() {
             letterSpacing: "-0.02em",
           }}
         >
-          Cuatro niveles, sin sorpresas económicas.
+          Cuatro niveles, sin sorpresas económicas
         </h2>
         <p className="text-base text-mute max-w-[680px] mb-12 md:mb-14">
           Cada paso tiene un coste claro antes de empezar. Solo se avanza al
@@ -140,11 +140,9 @@ export function HowIWork() {
           <Icon name="star" size={18} color="var(--accent)" />
           <p className="text-sm text-body">
             <strong className="text-ink font-semibold">
-              * Los 50 € de la valoración se descuentan del informe pericial.
-            </strong>{" "}
-            Si decides seguir adelante tras el nivel 2, el coste efectivo del
-            informe arranca en{" "}
-            <strong className="text-ink font-semibold">450 €</strong>.
+              * Los 50 € de la valoración se descontarían del precio del
+              informe pericial si decidimos seguir adelante.
+            </strong>
           </p>
         </div>
 
