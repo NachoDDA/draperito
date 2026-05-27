@@ -17,7 +17,7 @@ const SITUATIONS = [
   {
     ic: "briefcase" as const,
     t: "¿Presentas secuelas que te limitan en el día a día?",
-    d: "Secuelas que limitan tu actividad, o discrepancia con la mutua sobre el alta o el grado de incapacidad.",
+    d: "Secuelas que limitan tu actividad o discrepancia con la mutua.",
     bullets: [
       "Valoración del daño y limitaciones reales",
     ],

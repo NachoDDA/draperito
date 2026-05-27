@@ -18,6 +18,7 @@ Servicios principales:
 - Valoración pericial por videoconsulta (50 €, 20 min)
 - Informe pericial médico escrito (desde 500 €)
 - Ratificación judicial del informe (300 €)
+- Revisión de informes periciales de terceros (desde 100 €)
 - Reunión profesional gratuita para abogados y despachos
 
 ## Páginas principales
@@ -35,6 +36,17 @@ Servicios principales:
 ## Especialidad y enfoque
 
 Medicina Física y Rehabilitación con capacitación pericial. Trayectoria: guardias en traumatología (fase aguda), consulta de rehabilitación (evolución clínica), unidad del dolor (dolor y secuelas), estabilización. Esa visión integral —de la lesión inicial a la secuela definitiva— es lo que diferencia un informe pericial que se sostiene en sala. Miembro de SERMEF, SED, SERI.
+
+## Formación y trayectoria
+
+- Graduada en Medicina y Cirugía por la Universidad de Valencia.
+- Especialista en Medicina Física y Rehabilitación (residencia en el Hospital Gregorio Marañón, Madrid).
+- Médico adjunto en el Hospital de la Ribera (Unidad de Musculoesquelético de Rehabilitación y Unidad de Dolor).
+- Capacitación en Valoración del Daño Corporal por el Colegio Oficial de Médicos de Valencia.
+- Máster en Valoración del Daño Corporal y Perito Judicial.
+- Máster en Dolor Musculoesquelético; Máster en Ecografía Musculoesquelética e Intervencionismo; Máster en Medicina Manual Musculoesquelética.
+- Miembro de SERMEF (y su grupo de dolor), Sociedad Española del Dolor (SED) y Sociedad de Rehabilitación Intervencionista (SERI).
+- Autora de numerosos artículos en revistas de impacto.
 
 ## Marco normativo aplicable
 

@@ -27,7 +27,7 @@ export function FAQ() {
   return (
     <section id="faq" className="bg-paper-alt border-b border-line reveal">
       <div className="wrap py-16 md:py-24">
-        <Eyebrow className="mb-3.5">04 — Antes de reservar</Eyebrow>
+        <Eyebrow className="mb-3.5">05 — Antes de reservar</Eyebrow>
         <h2
           className="font-serif text-ink max-w-[760px] mb-12"
           style={{

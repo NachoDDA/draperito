@@ -8,6 +8,7 @@ import { LawyerBanner } from "@/components/home/LawyerBanner";
 import { Situations } from "@/components/home/Situations";
 import { HowIWork } from "@/components/home/HowIWork";
 import { AboutClara } from "@/components/home/AboutClara";
+import { Trayectoria } from "@/components/home/Trayectoria";
 import { FAQ } from "@/components/home/FAQ";
 import { FinalCTA } from "@/components/home/FinalCTA";
 
@@ -49,6 +50,7 @@ export default function HomePage() {
         <Situations />
         <HowIWork />
         <AboutClara />
+        <Trayectoria />
         <FAQ />
         <FinalCTA />
       </main>

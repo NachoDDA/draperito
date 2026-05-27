@@ -12,6 +12,11 @@ const FEES = [
     d: "Cubre ratificación, desplazamiento dentro de la Comunidad Valenciana (<45 min) y preparación.",
   },
   {
+    t: "Revisión de informes",
+    p: "Desde 100 €",
+    d: "Revisión de informes o periciales sin encargo de uno nuevo. Honorarios a convenir según entidad y complejidad del informe a revisar.",
+  },
+  {
     t: "Acuerdo marco",
     p: "Negociable",
     d: "Para despachos con volumen recurrente. Tarifas reducidas y plazos prioritarios.",
@@ -32,7 +37,7 @@ export function Fees() {
         >
           Tarifas profesionales
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {FEES.map((c) => (
             <div
               key={c.t}

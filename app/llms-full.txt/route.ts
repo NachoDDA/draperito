@@ -38,7 +38,7 @@ Coche, moto, atropello o caída del transporte público. Tienes lesiones, partes
 - Documento técnico para tu reclamación.
 
 ### ¿Presentas secuelas que te limitan en el día a día?
-Secuelas que limitan tu actividad, o discrepancia con la mutua sobre el alta o el grado de incapacidad.
+Secuelas que limitan tu actividad o discrepancia con la mutua.
 - Valoración del daño y limitaciones reales.
 
 ### Tu aseguradora ofrece menos de lo que te corresponde
@@ -81,7 +81,34 @@ Además, lo compagino trabajando en la unidad del dolor, lo que me permite valor
 
 Esta visión integral del proceso, desde el momento de la lesión hasta la estabilización de las secuelas, me permite realizar valoraciones del daño corporal rigurosas, objetivas y fundamentadas en la práctica clínica real.
 
-## 04 — Preguntas frecuentes
+## 04 — Trayectoria · Formación y trayectoria profesional
+
+Formación:
+- Graduada en Medicina y Cirugía por la Universidad de Valencia.
+- Especialista en Medicina Física y Rehabilitación — residencia en el Hospital Gregorio Marañón (Madrid).
+
+Ejercicio actual:
+- Médico adjunto en el Hospital de la Ribera — Unidad de Musculoesquelético de Rehabilitación y Unidad de Dolor.
+
+Valoración del daño corporal:
+- Capacitación en Valoración del Daño Corporal por el Colegio Oficial de Médicos de Valencia.
+- Máster en Valoración del Daño Corporal y Perito Judicial.
+
+Formación complementaria:
+- Máster en Dolor Musculoesquelético.
+- Máster en Ecografía Musculoesquelética e Intervencionismo.
+- Máster en Medicina Manual Musculoesquelética.
+
+Sociedades científicas:
+- Miembro de la Sociedad Española de Rehabilitación y Medicina Física (SERMEF), y de su grupo de dolor.
+- Sociedad Española del Dolor (SED).
+- Sociedad de Rehabilitación Intervencionista (SERI).
+
+Docencia y divulgación:
+- Asistencia a numerosos cursos de formación en valoración del daño corporal, peritajes, dolor, ecografía y rehabilitación.
+- Autora de numerosos artículos en revistas de impacto.
+
+## 05 — Preguntas frecuentes
 
 **¿Y si después de la primera valoración no ves futuro a mi caso?**
 Te lo digo claro. No avanzas a un informe que no tiene base, y aquí termina el gasto.
@@ -171,6 +198,7 @@ Esta visión integral del proceso, desde el momento de la lesión hasta la estab
 
 - **Informe pericial estándar**: desde 500 €. Tras valoración previa de viabilidad. Caso sin complejidades técnicas adicionales.
 - **Ratificación judicial**: 300 €. Cubre ratificación, desplazamiento dentro de la Comunidad Valenciana (<45 min) y preparación.
+- **Revisión de informes**: desde 100 €. Revisión de informes o periciales sin encargo de uno nuevo. Honorarios a convenir según entidad y complejidad del informe a revisar.
 - **Acuerdo marco**: negociable. Para despachos con volumen recurrente. Tarifas reducidas y plazos prioritarios.
 
 Presupuesto individualizado por escrito antes de formalizar el encargo. IVA no incluido.
