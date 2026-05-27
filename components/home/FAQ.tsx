@@ -23,6 +23,67 @@ const SHORT = [
   },
 ];
 
+const LONG = [
+  {
+    q: "¿Qué es un peritaje médico y para qué sirve?",
+    paras: [
+      "Un peritaje médico es una valoración clínica con finalidad médico-legal realizada por un médico especializado. No se limita a describir una lesión, sino que analiza su evolución, cuantifica las secuelas y determina su impacto real en la funcionalidad, la autonomía y la vida diaria.",
+      "El objetivo es ofrecer una valoración clara, rigurosa e imparcial que permita entender qué ha ocurrido y cuáles son sus consecuencias, ya sea en un proceso judicial o en una reclamación extrajudicial.",
+      "Como médico perito, traduzco los hallazgos clínicos en conclusiones objetivas y fundamentadas, útiles para la toma de decisiones. Esta valoración resulta clave para establecer tiempos de recuperación, identificar secuelas permanentes y sostener una reclamación con base médica sólida.",
+      "Además, el informe puede ser defendido en juicio mediante ratificación, aportando claridad técnica en un entorno donde no siempre se interpreta adecuadamente la información médica.",
+      "Cada caso requiere un análisis individualizado, porque solo una valoración precisa permite ofrecer conclusiones fiables y verdaderamente útiles.",
+    ],
+  },
+  {
+    q: "¿Por qué un médico especialista en Medicina Física y Rehabilitación es el idóneo para realizar un informe de valoración del daño corporal?",
+    paras: [
+      "La formación durante 4 años de un médico especialista en Rehabilitación se centra en diagnosticar lesiones y enfermedades y analizar cómo afectan a la funcionalidad global de la persona, incluyendo su movilidad, autonomía, capacidad laboral y calidad de vida.",
+      "Además, está entrenado en el uso de escalas y pruebas objetivas para medir limitaciones, valorar secuelas permanentes y establecer pronósticos de recuperación.",
+      "Su enfoque multidisciplinar le permite integrar conocimientos de varias áreas médicas y traducir los hallazgos clínicos en el impacto real que tienen sobre la vida diaria y social del paciente, lo que resulta fundamental en el ámbito médico-legal.",
+    ],
+  },
+];
+
+type ShortQA = (typeof SHORT)[number];
+type LongQA = (typeof LONG)[number];
+
+function ShortCard({ o, className = "" }: { o: ShortQA; className?: string }) {
+  return (
+    <div className={`p-7 md:p-[30px] bg-paper ${className}`}>
+      <div
+        className="font-serif text-[18px] md:text-[19px] text-ink mb-2.5 leading-[1.25]"
+        style={{ letterSpacing: "-0.01em" }}
+      >
+        {o.q}
+      </div>
+      <p className="text-sm text-mute leading-[1.55]">{o.a}</p>
+    </div>
+  );
+}
+
+function LongCard({ b, className = "" }: { b: LongQA; className?: string }) {
+  return (
+    <div className={`p-7 md:p-9 bg-paper ${className}`}>
+      <div
+        className="font-serif text-[22px] text-ink mb-4 leading-[1.2]"
+        style={{ letterSpacing: "-0.015em" }}
+      >
+        {b.q}
+      </div>
+      {b.paras.map((p, i) => (
+        <p
+          key={i}
+          className={`text-sm text-mute leading-[1.65] ${
+            i < b.paras.length - 1 ? "mb-3" : ""
+          }`}
+        >
+          {p}
+        </p>
+      ))}
+    </div>
+  );
+}
+
 export function FAQ() {
   return (
     <section id="faq" className="bg-paper-alt border-b border-line reveal">
@@ -39,89 +100,30 @@ export function FAQ() {
           Preguntas frecuentes
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-line">
+        {/* Mobile: single column, natural order (5 short, then 2 long). */}
+        <div className="grid grid-cols-1 border-t border-l border-line md:hidden">
           {SHORT.map((o, i) => (
-            <div
-              key={i}
-              className="border-r border-b border-line p-7 md:p-[30px] bg-paper"
-            >
-              <div
-                className="font-serif text-[18px] md:text-[19px] text-ink mb-2.5 leading-[1.25]"
-                style={{ letterSpacing: "-0.01em" }}
-              >
-                {o.q}
-              </div>
-              <p className="text-sm text-mute leading-[1.55]">{o.a}</p>
-            </div>
+            <ShortCard key={i} o={o} className="border-r border-b border-line" />
+          ))}
+          {LONG.map((b, i) => (
+            <LongCard key={i} b={b} className="border-r border-b border-line" />
           ))}
         </div>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
-          <div className="bg-paper border border-line p-7 md:p-9">
-            <div
-              className="font-serif text-[22px] text-ink mb-4 leading-[1.2]"
-              style={{ letterSpacing: "-0.015em" }}
-            >
-              ¿Qué es un peritaje médico y para qué sirve?
-            </div>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              Un peritaje médico es una valoración clínica con finalidad
-              médico-legal realizada por un médico especializado. No se limita a
-              describir una lesión, sino que analiza su evolución, cuantifica
-              las secuelas y determina su impacto real en la funcionalidad, la
-              autonomía y la vida diaria.
-            </p>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              El objetivo es ofrecer una valoración clara, rigurosa e imparcial
-              que permita entender qué ha ocurrido y cuáles son sus
-              consecuencias, ya sea en un proceso judicial o en una reclamación
-              extrajudicial.
-            </p>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              Como médico perito, traduzco los hallazgos clínicos en
-              conclusiones objetivas y fundamentadas, útiles para la toma de
-              decisiones. Esta valoración resulta clave para establecer tiempos
-              de recuperación, identificar secuelas permanentes y sostener una
-              reclamación con base médica sólida.
-            </p>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              Además, el informe puede ser defendido en juicio mediante
-              ratificación, aportando claridad técnica en un entorno donde no
-              siempre se interpreta adecuadamente la información médica.
-            </p>
-            <p className="text-sm text-mute leading-[1.65]">
-              Cada caso requiere un análisis individualizado, porque solo una
-              valoración precisa permite ofrecer conclusiones fiables y
-              verdaderamente útiles.
-            </p>
+        {/* Desktop: two independent column stacks so the long blocks pack
+            tightly (masonry) — "¿Por qué…?" rises beside the short questions
+            and the empty space falls to the bottom-right. */}
+        <div className="hidden md:grid grid-cols-2 border-t border-l border-line">
+          <div className="border-r border-line flex flex-col">
+            <ShortCard o={SHORT[0]} className="border-b border-line" />
+            <ShortCard o={SHORT[2]} className="border-b border-line" />
+            <ShortCard o={SHORT[4]} className="border-b border-line" />
+            <LongCard b={LONG[0]} className="border-b border-line" />
           </div>
-          <div className="bg-paper border border-line p-7 md:p-9">
-            <div
-              className="font-serif text-[22px] text-ink mb-4 leading-[1.2]"
-              style={{ letterSpacing: "-0.015em" }}
-            >
-              ¿Por qué un médico especialista en Medicina Física y
-              Rehabilitación es el idóneo para realizar un informe de valoración
-              del daño corporal?
-            </div>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              La formación durante 4 años de un médico especialista en
-              Rehabilitación se centra en diagnosticar lesiones y enfermedades y
-              analizar cómo afectan a la funcionalidad global de la persona,
-              incluyendo su movilidad, autonomía, capacidad laboral y calidad de
-              vida.
-            </p>
-            <p className="text-sm text-mute leading-[1.65] mb-3">
-              Además, está entrenado en el uso de escalas y pruebas objetivas
-              para medir limitaciones, valorar secuelas permanentes y establecer
-              pronósticos de recuperación.
-            </p>
-            <p className="text-sm text-mute leading-[1.65]">
-              Su enfoque multidisciplinar le permite integrar conocimientos de
-              varias áreas médicas y traducir los hallazgos clínicos en el
-              impacto real que tienen sobre la vida diaria y social del
-              paciente, lo que resulta fundamental en el ámbito médico-legal.
-            </p>
+          <div className="border-r border-line flex flex-col">
+            <ShortCard o={SHORT[1]} className="border-b border-line" />
+            <ShortCard o={SHORT[3]} className="border-b border-line" />
+            <LongCard b={LONG[1]} className="border-b border-line" />
           </div>
         </div>
       </div>
