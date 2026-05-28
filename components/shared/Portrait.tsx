@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 type Props = {
-  height?: number;
+  height?: number; // when provided, applies as inline px height; omit to let className control height (e.g. responsive `h-[400px] md:h-[520px]`)
   caption?: string;
   className?: string;
   src?: string; // when provided, renders the real photo; otherwise hatched placeholder
@@ -9,7 +9,7 @@ type Props = {
 };
 
 export function Portrait({
-  height = 520,
+  height,
   caption = "Retrato profesional · pendiente",
   className = "",
   src,
@@ -20,7 +20,7 @@ export function Portrait({
     return (
       <div
         className={`relative w-full overflow-hidden ${className}`}
-        style={{ height }}
+        style={height !== undefined ? { height } : undefined}
       >
         <Image
           src={src}
@@ -28,7 +28,7 @@ export function Portrait({
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 600px"
           className="object-cover object-center"
-          priority={height > 500}
+          priority={(height ?? 0) > 500 || /grayscale|h-\[/.test(className)}
         />
       </div>
     );

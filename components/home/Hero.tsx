@@ -66,10 +66,13 @@ export function Hero() {
             </div>
           </div>
           <div className="order-first lg:order-last">
+            {/* Responsive heights: shorter on mobile so the photo doesn't
+                dominate the iPhone viewport. Grayscale filter for an
+                editorial B&W treatment in the hero. */}
             <Portrait
-              height={620}
               src={PORTRAIT_IMAGE}
               alt="Dra. Clara Vidal Millet en su consulta"
+              className="grayscale h-[380px] md:h-[520px] lg:h-[620px]"
             />
           </div>
         </div>
