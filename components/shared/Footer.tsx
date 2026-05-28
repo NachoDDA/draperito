@@ -6,7 +6,6 @@ import {
   EMAIL_CONTACT,
   WHATSAPP_NUMBER,
   COLEGIADO_NUM,
-  COLEGIO,
   LINKEDIN_URL,
   whatsappUrl,
 } from "@/lib/config";
@@ -28,7 +27,7 @@ export function Footer() {
               daño corporal.
             </p>
             <div className="font-mono text-[11px] mt-6 tracking-[0.06em]" style={{ color: "#7D8799" }}>
-              Colegiada nº {COLEGIADO_NUM} · {COLEGIO}
+              Colegiada nº {COLEGIADO_NUM}
             </div>
           </div>
 
@@ -69,9 +68,6 @@ export function Footer() {
 
         <div className="mt-12 md:mt-14 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row justify-between gap-3 text-xs" style={{ color: "#7D8799" }}>
           <div className="font-mono tracking-[0.06em]">© 2026 · CLARA VIDAL MILLET</div>
-          <div className="font-mono tracking-[0.06em]">
-            Cumplimiento RGPD · datos de salud (art. 9)
-          </div>
         </div>
       </div>
     </footer>
