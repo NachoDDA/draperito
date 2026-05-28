@@ -1,6 +1,20 @@
 # Security audit — web-Clara
 
 Audit date: 2026-05-18 · Auditor: Claude (exhaustive review)
+Last re-verified: 2026-05-28 against production at `https://draperito.com`
+
+## Live grade on production domain
+
+Mozilla Observatory scan against `draperito.com` (run 2026-05-28):
+
+- **Grade: B+ / score 80** — [view report](https://developer.mozilla.org/en-US/observatory/analyze?host=draperito.com)
+- 9 of 10 tests passed.
+- The single failing test is CSP using `'unsafe-inline'` / `'unsafe-eval'` (architectural ceiling — see Residual risk #3 below).
+- All 7 security headers configured in `next.config.ts` (CSP, HSTS, X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy, Cross-Origin-Opener-Policy) **survived intact** on the custom domain — Vercel's edge does not strip any of them.
+- `http://draperito.com` → 308 → HTTPS works correctly.
+- `www.draperito.com` → 308 → apex works correctly.
+
+---
 
 This site is a **static marketing site** for a healthcare professional. No server logic, no user input, no auth, no database, no API routes. The realistic threat model is:
 

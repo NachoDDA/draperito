@@ -1,5 +1,7 @@
 # web-Clara — Dra. Clara Vidal Millet
 
+🌐 **Production**: [draperito.com](https://draperito.com) — `www.draperito.com` permanently redirects (308) to the apex. `draperitocom.vercel.app` is kept as a backup URL.
+
 Marketing site for **Dra. Clara Vidal Millet**, a Valencia-based forensic medical expert ("perito médico") specializing in personal-injury valuation. Built from the v2 design bundle exported from Claude Design.
 
 Two routes:
@@ -145,7 +147,7 @@ The nav lists 7 items (Sobre mí, Servicios, Áreas, Honorarios, Abogados, Blog,
 
 ## Deploy to Vercel
 
-Vercel auto-detects Next.js — zero config needed. The domain is already on Vercel, so the deployment path is the smoothest possible.
+Vercel auto-detects Next.js — zero config needed. The domain (`draperito.com`) is already attached and serving production. Subsequent deploys happen automatically on `git push origin main`.
 
 ### Option A — Git-based (recommended)
 
