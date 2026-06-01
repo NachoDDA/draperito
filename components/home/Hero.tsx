@@ -73,6 +73,7 @@ export function Hero() {
               src={PORTRAIT_IMAGE}
               alt="Dra. Clara Vidal Millet en su consulta"
               className="grayscale h-[380px] md:h-[520px] lg:h-[620px]"
+              priority
             />
           </div>
         </div>

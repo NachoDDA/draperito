@@ -1,5 +1,7 @@
 // Site-wide configuration. Single source of truth for contact + booking links.
 
+export const SITE_URL = "https://draperito.com";
+
 // WhatsApp — number in international format, no '+' or spaces.
 // Spain +34 696 782 485 → "34696782485"
 export const WHATSAPP_NUMBER = "34696782485";
@@ -58,4 +60,8 @@ export const PORTRAIT_IMAGE_SOBRE = "/clara-portrait.jpg"; // Sobre Clara portra
 // replaces the `alternates` object per page rather than merging.
 export const LLM_ALTERNATE_TYPES = {
   "text/markdown": "/llms.txt",
+} as const;
+
+export const LLM_ALTERNATE_ABOGADOS_TYPES = {
+  "text/markdown": "/abogados/llms.txt",
 } as const;

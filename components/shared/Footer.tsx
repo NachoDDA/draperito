@@ -19,14 +19,20 @@ export function Footer() {
             <div className="font-serif text-[22px] text-white">
               Clara Vidal Millet
             </div>
-            <div className="font-mono text-[10px] tracking-[0.08em] mt-1" style={{ color: "#9FA9BA" }}>
+            <div
+              className="font-mono text-[10px] tracking-[0.08em] mt-1"
+              style={{ color: "var(--on-dark-muted)" }}
+            >
               MED. FÍSICA Y REHABILITACIÓN · DAÑO CORPORAL
             </div>
             <p className="text-[13px] mt-[22px] max-w-[300px] leading-[1.6]" style={{ color: "#B8C0CE" }}>
               Consulta en Valencia. Informes periciales con visión completa del
               daño corporal.
             </p>
-            <div className="font-mono text-[11px] mt-6 tracking-[0.06em]" style={{ color: "#7D8799" }}>
+            <div
+              className="font-mono text-[11px] mt-6 tracking-[0.06em]"
+              style={{ color: "var(--on-dark-muted)" }}
+            >
               Colegiada nº {COLEGIADO_NUM}
             </div>
           </div>
@@ -66,7 +72,10 @@ export function Footer() {
           </FooterCol>
         </div>
 
-        <div className="mt-12 md:mt-14 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row justify-between gap-3 text-xs" style={{ color: "#7D8799" }}>
+        <div
+          className="mt-12 md:mt-14 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row justify-between gap-3 text-xs"
+          style={{ color: "var(--on-dark-muted)" }}
+        >
           <div className="font-mono tracking-[0.06em]">© 2026 · CLARA VIDAL MILLET</div>
         </div>
       </div>
@@ -77,7 +86,10 @@ export function Footer() {
 function FooterCol({ heading, children }: { heading: string; children: React.ReactNode }) {
   return (
     <div className="flex flex-col gap-2.5">
-      <div className="font-mono text-xs tracking-[0.12em] uppercase mb-2" style={{ color: "var(--text-mute)" }}>
+      <div
+        className="font-mono text-xs tracking-[0.12em] uppercase mb-2"
+        style={{ color: "var(--on-dark-muted)" }}
+      >
         {heading}
       </div>
       {children}

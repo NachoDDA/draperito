@@ -11,6 +11,8 @@ export const dynamic = "force-static";
 
 const content = `# Dra. Clara Vidal Millet
 
+> Última actualización: 2026-06-01
+
 > Perito médico en Valencia. Valoración pericial del daño corporal con visión clínica completa, desde la lesión inicial hasta la secuela definitiva. Médica especialista en Medicina Física y Rehabilitación, capacitada en Valoración del Daño Corporal por el Ilustre Colegio Oficial de Médicos de Valencia. Nº colegiada 462875302.
 
 Servicios principales:
@@ -25,6 +27,7 @@ Servicios principales:
 
 - [Inicio](https://draperito.com/): presentación, cuatro situaciones frecuentes, proceso de cuatro niveles, FAQ.
 - [Para abogados](https://draperito.com/abogados): información técnica, compromiso de servicio y honorarios para despachos y aseguradoras.
+- [Para abogados (llms.txt)](https://draperito.com/abogados/llms.txt): resumen markdown específico de la página de despachos.
 
 ## Documentos legales
 

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/config";
 
 // Explicit allow-list for the major LLM crawlers in addition to the wildcard.
 // Default rules already let everyone in; these entries are a positive signal
@@ -11,6 +12,7 @@ const LLM_CRAWLERS = [
   "ClaudeBot", // Anthropic training
   "Claude-Web", // Anthropic on-demand browsing
   "PerplexityBot", // Perplexity
+  "OAI-SearchBot", // OpenAI search / ChatGPT browsing
   "CCBot", // Common Crawl — feeds many models
 ];
 
@@ -20,7 +22,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/" },
       ...LLM_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/" })),
     ],
-    sitemap: "https://draperito.com/sitemap.xml",
-    host: "https://draperito.com",
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }

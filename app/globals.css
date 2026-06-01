@@ -13,6 +13,9 @@
   --accent: #b8664b;
   --accent-ink: #8a4a34;
   --ok: #2f6b4f;
+  /* Muted text on dark (footer) — WCAG AA on --ink */
+  --on-dark-muted: #a8b4c8;
+  --on-dark-quiet: #8f9db3;
 }
 
 @theme inline {
