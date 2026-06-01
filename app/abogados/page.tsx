@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { LLM_ALTERNATE_TYPES } from "@/lib/config";
+import { LLM_ALTERNATE_ABOGADOS_TYPES } from "@/lib/config";
+import { abogadosJsonLdGraph } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Header } from "@/components/shared/Header";
 import { Footer } from "@/components/shared/Footer";
 import { FloatingActions } from "@/components/shared/FloatingActions";
@@ -13,7 +15,7 @@ export const metadata: Metadata = {
   title: "Para abogados y despachos — Peritaje médico con defensa en sala",
   description:
     "Perito médico para abogados, despachos y aseguradoras en Valencia. Visión clínica completa del daño corporal, entrega en < 3 semanas, ratificación en Comunidad Valenciana.",
-  alternates: { canonical: "/abogados", types: LLM_ALTERNATE_TYPES },
+  alternates: { canonical: "/abogados", types: LLM_ALTERNATE_ABOGADOS_TYPES },
 };
 
 export default function AbogadosPage() {
@@ -29,6 +31,7 @@ export default function AbogadosPage() {
       </main>
       <Footer />
       <FloatingActions />
+      <JsonLd data={abogadosJsonLdGraph()} />
     </>
   );
 }

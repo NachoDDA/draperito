@@ -1,20 +1,20 @@
 "use client";
 
-import { useEffect, type ReactNode, type MouseEvent } from "react";
-import { getCalApi } from "@calcom/embed-react";
+import { useState, type ReactNode, type MouseEvent } from "react";
 import { Button } from "./Button";
 import { CAL_EMBED_JS_URL } from "@/lib/config";
 
-let calInitPromise: Promise<void> | null = null;
+type CalApi = Awaited<
+  ReturnType<typeof import("@calcom/embed-react").getCalApi>
+>;
 
-/**
- * Initialise the Cal.com embed once per page. Returns a promise that resolves
- * after `cal("ui", ...)` has been called, so subsequent modal calls inherit
- * the same theme + styles.
- */
-function initCal() {
+let calInitPromise: Promise<CalApi> | null = null;
+
+/** Load Cal.com embed only on first booking click — keeps it off the critical path. */
+async function loadCal(): Promise<CalApi> {
   if (calInitPromise) return calInitPromise;
   calInitPromise = (async () => {
+    const { getCalApi } = await import("@calcom/embed-react");
     const cal = await getCalApi({ embedJsUrl: CAL_EMBED_JS_URL });
     cal("ui", {
       theme: "light",
@@ -31,6 +31,7 @@ function initCal() {
       hideEventTypeDetails: false,
       layout: "month_view",
     });
+    return cal;
   })();
   return calInitPromise;
 }
@@ -45,8 +46,8 @@ type Variant =
 type Size = "sm" | "md" | "lg";
 
 type Props = {
-  calLink: string; // e.g. "clara-vidal-millet-ym8li5/valoracion"
-  fallbackHref: string; // full URL used when JS is disabled
+  calLink: string;
+  fallbackHref: string;
   children: ReactNode;
   variant?: Variant;
   size?: Size;
@@ -61,19 +62,29 @@ export function BookingCTA({
   children,
   ...buttonProps
 }: Props) {
-  useEffect(() => {
-    initCal();
-  }, []);
+  const [opening, setOpening] = useState(false);
 
   const onClick = async (e: MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    await initCal();
-    const cal = await getCalApi({ embedJsUrl: CAL_EMBED_JS_URL });
-    cal("modal", { calLink });
+    if (opening) return;
+    setOpening(true);
+    try {
+      const cal = await loadCal();
+      cal("modal", { calLink });
+    } catch {
+      window.location.assign(fallbackHref);
+    } finally {
+      setOpening(false);
+    }
   };
 
   return (
-    <Button {...buttonProps} href={fallbackHref} onClick={onClick}>
+    <Button
+      {...buttonProps}
+      href={fallbackHref}
+      onClick={onClick}
+      aria-busy={opening}
+    >
       {children}
     </Button>
   );

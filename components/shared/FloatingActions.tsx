@@ -10,7 +10,7 @@ export function FloatingActions() {
         rel="noopener noreferrer"
         title="Dudas rápidas por WhatsApp"
         aria-label="Dudas rápidas por WhatsApp"
-        className="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(37,211,102,0.4)] hover:scale-105 transition-transform"
+        className="w-14 h-14 rounded-full bg-[#1A8F4A] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(26,143,74,0.4)] hover:scale-105 transition-transform"
       >
         <Icon name="whatsapp" size={28} color="#fff" />
       </a>

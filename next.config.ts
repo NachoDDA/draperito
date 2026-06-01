@@ -62,6 +62,12 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  images: {
+    formats: ["image/avif", "image/webp"],
+  },
+  experimental: {
+    optimizePackageImports: ["@calcom/embed-react"],
+  },
   async headers() {
     return [
       {

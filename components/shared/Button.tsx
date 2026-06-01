@@ -28,7 +28,7 @@ const variantMap: Record<Variant, string> = {
     "bg-transparent text-white border border-white/30 hover:bg-white/10",
   accent: "bg-accent text-white border border-accent hover:bg-accent-ink hover:border-accent-ink",
   whatsapp:
-    "bg-[#25D366] text-white border border-[#25D366] hover:bg-[#1DA851] hover:border-[#1DA851]",
+    "bg-[#1A8F4A] text-white border border-[#1A8F4A] hover:bg-[#157A3F] hover:border-[#157A3F]",
 };
 
 export function Button({

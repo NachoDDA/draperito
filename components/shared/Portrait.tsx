@@ -1,11 +1,13 @@
 import Image from "next/image";
 
 type Props = {
-  height?: number; // when provided, applies as inline px height; omit to let className control height (e.g. responsive `h-[400px] md:h-[520px]`)
+  height?: number;
   caption?: string;
   className?: string;
-  src?: string; // when provided, renders the real photo; otherwise hatched placeholder
+  src?: string;
   alt?: string;
+  /** LCP hero image — priority + fetchPriority=high + no lazy loading */
+  priority?: boolean;
 };
 
 export function Portrait({
@@ -14,8 +16,8 @@ export function Portrait({
   className = "",
   src,
   alt = "",
+  priority = false,
 }: Props) {
-  // Real photo path — render via next/image for optimisation.
   if (src) {
     return (
       <div
@@ -28,13 +30,13 @@ export function Portrait({
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 600px"
           className="object-cover object-center"
-          priority={(height ?? 0) > 500 || /grayscale|h-\[/.test(className)}
+          priority={priority}
+          fetchPriority={priority ? "high" : undefined}
         />
       </div>
     );
   }
 
-  // Fallback: hatched placeholder with silhouette.
   const patternId = `portrait-pattern-${height}`;
   return (
     <div

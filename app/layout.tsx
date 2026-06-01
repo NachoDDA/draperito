@@ -41,6 +41,12 @@ export const metadata: Metadata = {
     description:
       "Valoración pericial del daño corporal. Médico especialista en Medicina Física y Rehabilitación.",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dra. Clara Vidal Millet · Perito médico en Valencia",
+    description:
+      "Valoración pericial del daño corporal. Médico especialista en Medicina Física y Rehabilitación.",
+  },
   // alternates.types lives on each page (not here) because Next.js metadata
   // replaces the `alternates` object per page rather than merging fields.
   // See `LLM_ALTERNATE_TYPES` in lib/config.ts and its use in every page.tsx.

@@ -69,7 +69,7 @@ export function CookieBanner() {
               href="/politica-de-cookies"
               className="underline hover:text-white"
             >
-              Más información
+              Política de cookies
             </Link>
             .
           </p>
@@ -78,14 +78,14 @@ export function CookieBanner() {
           <button
             type="button"
             onClick={dismiss}
-            className="bg-accent hover:bg-accent-ink text-white text-sm font-medium px-5 py-2.5 rounded-[2px] transition-colors"
+            className="bg-accent-ink hover:bg-ink text-white text-sm font-medium px-5 py-2.5 rounded-[2px] transition-colors"
           >
             Entendido
           </button>
           <Link
             href="/politica-de-privacidad"
             className="text-[13px] hover:text-white"
-            style={{ color: "#9FA9BA" }}
+            style={{ color: "#B8C0CE" }}
           >
             Política de privacidad
           </Link>
