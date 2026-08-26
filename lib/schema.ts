@@ -1,4 +1,4 @@
-import { faqSchemaEntities } from "@/lib/faq";
+import { faqCalculadoraSchemaEntities, faqSchemaEntities } from "@/lib/faq";
 import {
   COLEGIADO_NUM,
   CONSULTA_ADDRESS_LINE1,
@@ -121,6 +121,60 @@ export function abogadosJsonLdGraph() {
         description:
           "Informes de peritaje médico, revisión de informes adversos y ratificación judicial del daño corporal para abogados, despachos y aseguradoras.",
         serviceType: "Informe pericial médico y ratificación judicial",
+      },
+    ],
+  };
+}
+
+export function calculadoraJsonLdGraph() {
+  const pageUrl = `${SITE_URL}/calculadora-indemnizacion`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      medicalBusinessBase(),
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Inicio",
+            item: SITE_URL,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Calculadora de indemnización",
+            item: pageUrl,
+          },
+        ],
+      },
+      {
+        "@type": "WebApplication",
+        "@id": `${pageUrl}#app`,
+        name: "Calculadora de indemnización por accidente de tráfico",
+        url: pageUrl,
+        applicationCategory: "HealthApplication",
+        operatingSystem: "Web",
+        isAccessibleForFree: true,
+        provider: { "@id": BUSINESS_ID },
+        description:
+          "Estimación orientativa de la indemnización por accidente de tráfico según el baremo de la Ley 35/2015, con las modificaciones de la Ley 5/2025. Devuelve una horquilla, no una cifra vinculante: los puntos de secuela los fija una valoración médica.",
+        offers: {
+          "@type": "Offer",
+          price: 0,
+          priceCurrency: "EUR",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
+        mainEntity: faqCalculadoraSchemaEntities().map(({ question, answer }) => ({
+          "@type": "Question" as const,
+          name: question,
+          acceptedAnswer: { "@type": "Answer" as const, text: answer },
+        })),
       },
     ],
   };

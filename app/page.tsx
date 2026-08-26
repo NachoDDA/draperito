@@ -9,6 +9,7 @@ import { FloatingActions } from "@/components/shared/FloatingActions";
 import { Hero } from "@/components/home/Hero";
 import { LawyerBanner } from "@/components/home/LawyerBanner";
 import { Situations } from "@/components/home/Situations";
+import { CalculadoraSection } from "@/components/calculadora/CalculadoraSection";
 import { HowIWork } from "@/components/home/HowIWork";
 import { AboutClara } from "@/components/home/AboutClara";
 import { Trayectoria } from "@/components/home/Trayectoria";
@@ -31,6 +32,7 @@ export default function HomePage() {
         <Hero />
         <LawyerBanner />
         <Situations />
+        <CalculadoraSection numero="02" idPrefijo="home" />
         <HowIWork />
         <AboutClara />
         <Trayectoria />

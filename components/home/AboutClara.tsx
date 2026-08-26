@@ -13,7 +13,7 @@ export function AboutClara() {
             alt="Dra. Clara Vidal Millet"
           />
           <div>
-            <Eyebrow className="mb-3.5">03 — Sobre Clara</Eyebrow>
+            <Eyebrow className="mb-3.5">04 — Sobre Clara</Eyebrow>
             <h2
               className="font-serif text-ink mb-6"
               style={{

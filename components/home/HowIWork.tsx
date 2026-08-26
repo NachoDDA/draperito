@@ -45,7 +45,7 @@ export function HowIWork() {
       className="bg-paper-alt border-b border-line reveal"
     >
       <div className="wrap py-16 md:py-24" id="reservar">
-        <Eyebrow className="mb-3.5">02 — Cómo trabajo tu caso</Eyebrow>
+        <Eyebrow className="mb-3.5">03 — Cómo trabajo tu caso</Eyebrow>
         <h2
           className="font-serif text-ink max-w-[720px] mb-2"
           style={{

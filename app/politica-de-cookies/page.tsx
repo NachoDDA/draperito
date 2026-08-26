@@ -62,6 +62,30 @@ export default function CookiesPage() {
         </li>
       </ul>
 
+
+      <h3>3.2 Almacenamiento de sesión (sessionStorage) — calculadora</h3>
+      <p>
+        La calculadora de indemnización guarda tus respuestas en una entrada de{" "}
+        <code>sessionStorage</code> denominada <code>cvm-calculadora-v1</code>,
+        con la <strong>única finalidad</strong> de que no pierdas lo introducido
+        si recargas la página o navegas a otra sección. Esta entrada:
+      </p>
+      <ul>
+        <li>No identifica al usuario.</li>
+        <li>No se transmite a ningún servidor.</li>
+        <li>Se borra automáticamente al cerrar la pestaña.</li>
+      </ul>
+      <p>
+        Al tratarse de almacenamiento{" "}
+        <strong>estrictamente necesario</strong> para prestar un servicio
+        expresamente solicitado por el usuario, está exento del deber de
+        consentimiento previo conforme al art. 22.2 de la LSSI y a las
+        directrices de la AEPD. El envío de la estimación junto con una reserva
+        de cita es una acción distinta y sí requiere consentimiento explícito,
+        tal y como se detalla en la{" "}
+        <a href="/politica-de-privacidad">política de privacidad</a>.
+      </p>
+
       <h2>4. Cookies de terceros — herramienta de reservas (Cal.com)</h2>
       <p>
         Cuando el usuario abre el modal de reserva de cita, se carga contenido

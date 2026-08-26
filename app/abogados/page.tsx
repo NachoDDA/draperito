@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Header } from "@/components/shared/Header";
 import { Footer } from "@/components/shared/Footer";
 import { FloatingActions } from "@/components/shared/FloatingActions";
-import { Breadcrumb } from "@/components/abogados/Breadcrumb";
+import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { AbogadosHero } from "@/components/abogados/Hero";
 import { WhyClara } from "@/components/abogados/WhyClara";
 import { Fees } from "@/components/abogados/Fees";
@@ -23,7 +23,7 @@ export default function AbogadosPage() {
     <>
       <Header active="abogados" />
       <main>
-        <Breadcrumb />
+        <Breadcrumb actual="Para abogados" />
         <AbogadosHero />
         <WhyClara />
         <Fees />

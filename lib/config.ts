@@ -27,6 +27,12 @@ export const CAL_ABOGADOS_LINK = "clara-vidal-millet-ym8li5/despachos";
 export const CAL_VALORACION_URL = `https://cal.eu/${CAL_VALORACION_LINK}`;
 export const CAL_ABOGADOS_URL = `https://cal.eu/${CAL_ABOGADOS_LINK}`;
 
+// Slug de la pregunta de reserva del evento `valoracion` donde la calculadora
+// deja su resumen. Debe coincidir EXACTAMENTE con el identificador del campo
+// creado en el panel de Cal.com; si no coincide, el prefill se ignora en
+// silencio y la reserva sigue funcionando.
+export const CAL_CAMPO_ESTIMACION = "estimacion";
+
 export function valoracionHref(): string {
   return CAL_VALORACION_URL || "#reservar";
 }
@@ -64,4 +70,8 @@ export const LLM_ALTERNATE_TYPES = {
 
 export const LLM_ALTERNATE_ABOGADOS_TYPES = {
   "text/markdown": "/abogados/llms.txt",
+} as const;
+
+export const LLM_ALTERNATE_CALCULADORA_TYPES = {
+  "text/markdown": "/calculadora-indemnizacion/llms.txt",
 } as const;

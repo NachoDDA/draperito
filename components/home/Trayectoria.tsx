@@ -52,7 +52,7 @@ export function Trayectoria() {
     <section id="trayectoria" className="bg-paper-alt border-b border-line reveal">
       <div className="wrap py-16 md:py-24">
         <div className="mb-10 md:mb-14 max-w-[760px]">
-          <Eyebrow className="mb-3.5">04 — Trayectoria</Eyebrow>
+          <Eyebrow className="mb-3.5">05 — Trayectoria</Eyebrow>
           <h2
             className="font-serif text-ink"
             style={{

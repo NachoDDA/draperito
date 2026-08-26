@@ -16,7 +16,11 @@ type IconName =
   | "star"
   | "download"
   | "menu"
-  | "close";
+  | "close"
+  | "info"
+  | "lock"
+  | "search"
+  | "chevron-down";
 
 type Props = {
   name: IconName;
@@ -167,6 +171,33 @@ export function Icon({
       return (
         <svg {...p}>
           <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      );
+    case "info":
+      return (
+        <svg {...p}>
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 16v-4M12 8h.01" />
+        </svg>
+      );
+    case "lock":
+      return (
+        <svg {...p}>
+          <rect x="3" y="11" width="18" height="11" rx="2" />
+          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+        </svg>
+      );
+    case "search":
+      return (
+        <svg {...p}>
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+      );
+    case "chevron-down":
+      return (
+        <svg {...p}>
+          <path d="m6 9 6 6 6-6" />
         </svg>
       );
     default:
