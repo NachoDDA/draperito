@@ -5,7 +5,7 @@ import { BookingCTA } from "@/components/shared/BookingCTA";
 import { Button } from "@/components/shared/Button";
 import { Icon } from "@/components/shared/Icon";
 import {
-  CAL_CAMPO_ESTIMACION,
+  CAL_CAMPO_RESUMEN,
   CAL_VALORACION_LINK,
   CAL_VALORACION_URL,
 } from "@/lib/config";
@@ -157,7 +157,7 @@ export function Calculadora({ idPrefijo = "calc" }: { idPrefijo?: string }) {
   const puedeSeguir = paso !== 1 || num(st.edad, 110) > 0;
 
   const prefill = consiento
-    ? { [CAL_CAMPO_ESTIMACION]: resumenParaReserva(entrada, r) }
+    ? { [CAL_CAMPO_RESUMEN]: resumenParaReserva(entrada, r) }
     : undefined;
 
   // ── piezas reutilizadas ─────────────────────────────────────────────
