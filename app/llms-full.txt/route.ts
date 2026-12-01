@@ -320,6 +320,71 @@ Cobertura de responsabilidad civil profesional exigida por la colegiación médi
 
 ## Legislación y jurisdicción
 Legislación española. Juzgados y Tribunales de Valencia. Resolución de litigios en línea (consumidores): https://ec.europa.eu/consumers/odr
+
+---
+
+# Calculadora de indemnización — Dra. Clara Vidal Millet
+URL: https://draperito.com/calculadora-indemnizacion
+Versión en inglés: https://draperito.com/en/compensation-calculator
+
+## Qué es
+
+Herramienta gratuita que estima una HORQUILLA orientativa de indemnización por accidente de tráfico según el baremo español. No devuelve una cifra exacta a propósito: los puntos de secuela los fija un médico tras explorar al lesionado, no un formulario. El cálculo se ejecuta íntegramente en el navegador del usuario y no se almacena ni transmite ningún dato.
+
+## Qué calcula
+
+- Lesiones temporales (Tabla 3.A): días de hospitalización, de baja médica o laboral y de rehabilitación hasta la estabilización. Los grados son excluyentes: cada día se tarifa en uno solo, no se acumulan.
+- Intervenciones quirúrgicas (Tabla 3.B): horquilla por intervención según complejidad.
+- Secuelas (Tablas 2.A.1 y 2.A.2): puntos por secuela combinados por la fórmula de Balthazard del art. 98, valorados según el total de puntos y la edad del lesionado. Las secuelas funcionales y las estéticas se valoran por separado y se suman.
+
+## Qué NO calcula
+
+- Lucro cesante (Tabla 2.C). En lesiones que afectan a la capacidad de trabajar puede superar a todos los conceptos anteriores sumados.
+- Gastos futuros de asistencia sanitaria, prótesis y adaptación de vivienda o vehículo.
+- Perjuicio moral por pérdida de calidad de vida de familiares en grandes lesionados.
+- Daños materiales del vehículo.
+
+## Limitaciones declaradas
+
+Es una estimación orientativa. No tiene valor legal y no vincula a ninguna aseguradora. La cuantía real depende de los puntos de secuela reconocidos, del lucro cesante y de la responsabilidad determinada en el caso. Sin alta médica no hay estabilización, y sin estabilización las secuelas todavía no son valorables.
+
+---
+
+# Zonas de actuación
+
+Valoración telemática desde cualquier punto de España. Exploración presencial y ratificación judicial en las zonas siguientes.
+
+## Valencia
+URL: https://draperito.com/perito-medico-valencia · EN: https://draperito.com/en/medical-expert-valencia
+
+Consulta presencial en C/ Cirilo Amorós, 57, 46004 Valencia. Es donde Clara pasa consulta y donde está el grueso de su trabajo pericial. Ratificación en los juzgados de Valencia y Audiencia Provincial sin recargo por desplazamiento. Plazos de entrega más cortos que en el resto de zonas.
+
+## Alicante
+URL: https://draperito.com/perito-medico-alicante · EN: https://draperito.com/en/medical-expert-alicante
+
+Alicante, Elche, Benidorm y Dénia. Comunidad Valenciana, por lo que la ratificación está cubierta por los honorarios ordinarios. Alta proporción de lesionados extranjeros en la Marina Baixa y la Vega Baja: consulta e informes disponibles en inglés.
+
+## Madrid
+URL: https://draperito.com/perito-medico-madrid · EN: https://draperito.com/en/medical-expert-madrid
+
+Clara hizo la residencia de Medicina Física y Rehabilitación en el Hospital Gregorio Marañón, por lo que conoce los circuitos asistenciales de la comunidad y cómo se documentan las lesiones en sus hospitales. Valoración inicial telemática; exploración presencial y ratificación con honorarios de desplazamiento acordados por escrito antes de aceptar el encargo.
+
+## Murcia
+URL: https://draperito.com/perito-medico-murcia · EN: https://draperito.com/en/medical-expert-murcia
+
+Murcia y Cartagena, dentro del radio habitual por cercanía con la provincia de Alicante. Alta proporción de lesionados extranjeros en la costa: consulta e informes disponibles en inglés.
+
+---
+
+# Versión en inglés
+
+Toda la web, salvo los textos legales, está disponible en inglés bajo /en. Los documentos legales se publican solo en castellano y son la versión vinculante: no se ofrece traducción precisamente para que no pueda haber discrepancia entre versiones.
+
+- Índice en inglés para agentes: https://draperito.com/en/llms.txt
+- Home: https://draperito.com/en
+- Calculadora: https://draperito.com/en/compensation-calculator
+- Para abogados: https://draperito.com/en/for-lawyers
+- Localizaciones: /en/medical-expert-valencia · -alicante · -madrid · -murcia
 `;
 
 export async function GET() {

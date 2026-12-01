@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { LLM_ALTERNATE_CALCULADORA_TYPES } from "@/lib/config";
+import { LLM_ALTERNATE_CALCULADORA_TYPES, SITE_URL } from "@/lib/config";
+import { alternativasHreflang } from "@/lib/i18n";
 import { calculadoraJsonLdGraph } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Header } from "@/components/shared/Header";
@@ -18,15 +19,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/calculadora-indemnizacion",
     types: LLM_ALTERNATE_CALCULADORA_TYPES,
+    ...alternativasHreflang("calculadora", SITE_URL),
   },
 };
 
 export default function CalculadoraPage() {
   return (
     <>
-      <Header />
+      <Header active="calculadora" lang="es" ruta="calculadora" />
       <main>
-        <Breadcrumb actual="Calculadora de indemnización" />
+        <Breadcrumb actual="Calculadora de indemnización" lang="es" />
         <CalculadoraSection
           comoTitulo="h1"
           encuadre="Accidente de tráfico · Baremo vigente"

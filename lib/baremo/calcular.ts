@@ -15,6 +15,7 @@ import {
   SECUELAS,
   type Anio,
 } from "./tablas.ts";
+import type { Lang } from "@/lib/i18n";
 
 export type Alta = "si" | "no" | "ns";
 
@@ -177,10 +178,33 @@ export const euroExacto = (n: number) => EUR_EXACTO.format(n);
  * Deliberadamente escueto: es un resumen de contexto, no datos clínicos.
  * Solo se envía si la persona marca la casilla de consentimiento.
  */
-export function resumenParaReserva(e: Entrada, r: Resultado): string {
-  const nSecuelas = e.secuelas.length;
+export function resumenParaReserva(
+  e: Entrada,
+  r: Resultado,
+  lang: Lang = "es",
+): string {
+  const n = e.secuelas.length;
+  const horquilla = `${euro(r.total.min)} – ${euro(r.total.max)}`;
+
+  if (lang === "en") {
+    const partes = [
+      `Indicative estimate: ${horquilla}`,
+      `${e.anio} accident`,
+      `age ${e.edad}`,
+      `${r.diasTotales} days of recovery`,
+    ];
+    if (e.intervenciones > 0) {
+      partes.push(`${e.intervenciones} ${e.intervenciones === 1 ? "surgery" : "surgeries"}`);
+    }
+    partes.push(
+      n === 0 ? "no sequelae selected" : `${n} ${n === 1 ? "sequela" : "sequelae"} selected`,
+    );
+    if (r.sinEstabilizar) partes.push("not yet medically discharged");
+    return `${partes.join(" · ")}. Calculated on the website, pending assessment.`;
+  }
+
   const partes = [
-    `Estimación orientativa: ${euro(r.total.min)} – ${euro(r.total.max)}`,
+    `Estimación orientativa: ${horquilla}`,
     `Accidente ${e.anio}`,
     `${e.edad} años`,
     `${r.diasTotales} días de recuperación`,
@@ -189,9 +213,9 @@ export function resumenParaReserva(e: Entrada, r: Resultado): string {
     partes.push(`${e.intervenciones} ${e.intervenciones === 1 ? "cirugía" : "cirugías"}`);
   }
   partes.push(
-    nSecuelas === 0
+    n === 0
       ? "sin secuelas marcadas"
-      : `${nSecuelas} ${nSecuelas === 1 ? "secuela marcada" : "secuelas marcadas"}`,
+      : `${n} ${n === 1 ? "secuela marcada" : "secuelas marcadas"}`,
   );
   if (r.sinEstabilizar) partes.push("sin alta médica todavía");
 

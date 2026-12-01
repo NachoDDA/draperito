@@ -1,7 +1,25 @@
 import { Button } from "@/components/shared/Button";
 import { Icon } from "@/components/shared/Icon";
+import { rutaDe, type Lang } from "@/lib/i18n";
 
-export function LawyerBanner() {
+const COPY = {
+  es: {
+    titulo: "¿Eres abogado o despacho?",
+    texto:
+      "Información técnica, modalidades de encargo y reunión profesional gratuita en una página aparte.",
+    cta: "Solicitar reunión",
+  },
+  en: {
+    titulo: "Are you a lawyer or a firm?",
+    texto:
+      "Technical detail, instruction options and a free professional meeting, on a page of their own.",
+    cta: "Request a meeting",
+  },
+} satisfies Record<Lang, unknown>;
+
+export function LawyerBanner({ lang = "es" }: { lang?: Lang }) {
+  const c = COPY[lang];
+
   return (
     <section
       id="abogados"
@@ -19,25 +37,24 @@ export function LawyerBanner() {
             className="font-serif text-2xl md:text-[28px] text-white leading-[1.2] mb-1.5"
             style={{ letterSpacing: "-0.02em" }}
           >
-            ¿Eres abogado o despacho?
+            {c.titulo}
           </div>
           <div
             className="text-sm md:text-[14.5px] leading-[1.5] max-w-[620px]"
             style={{ color: "#9FA9BA" }}
           >
-            Información técnica, modalidades de encargo y reunión profesional
-            gratuita en una página aparte.
+            {c.texto}
           </div>
         </div>
         <div className="md:justify-self-end">
           <Button
             variant="ghost-dark"
             size="md"
-            href="/abogados"
+            href={rutaDe("abogados", lang)}
             icon={<Icon name="arrow" size={15} color="#fff" />}
             className="whitespace-nowrap"
           >
-            Solicitar reunión
+            {c.cta}
           </Button>
         </div>
       </div>

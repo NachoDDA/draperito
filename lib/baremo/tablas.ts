@@ -18,6 +18,8 @@
  * Actualizaciones aplicadas: 2025 = +2,8 % sobre 2024 · 2026 = +2,9 % sobre 2025.
  */
 
+import type { Lang } from "@/lib/i18n";
+
 export type Anio = 2024 | 2025 | 2026;
 
 export const ANIOS: readonly Anio[] = [2024, 2025, 2026];
@@ -106,102 +108,142 @@ export const IPC_BAREMO: Record<Anio, number> = {
  * de las más frecuentes en accidente de tráfico.
  */
 export type ZonaSecuela =
-  | "Columna y cuello"
-  | "Extremidad superior"
-  | "Extremidad inferior"
-  | "Cabeza y sentidos"
-  | "Tórax y abdomen"
-  | "General"
-  | "Perjuicio estético";
+  | "columna"
+  | "superior"
+  | "inferior"
+  | "cabeza"
+  | "tronco"
+  | "general"
+  | "estetico";
+
+export const NOMBRE_ZONA: Record<Lang, Record<ZonaSecuela, string>> = {
+  es: {
+    columna: "Columna y cuello",
+    superior: "Extremidad superior",
+    inferior: "Extremidad inferior",
+    cabeza: "Cabeza y sentidos",
+    tronco: "Tórax y abdomen",
+    general: "General",
+    estetico: "Perjuicio estético",
+  },
+  en: {
+    columna: "Spine and neck",
+    superior: "Upper limb",
+    inferior: "Lower limb",
+    cabeza: "Head and senses",
+    tronco: "Chest and abdomen",
+    general: "General",
+    estetico: "Cosmetic damage",
+  },
+};
 
 export interface Secuela {
   id: string;
-  nombre: string;
+  nombre: Record<Lang, string>;
   zona: ZonaSecuela;
   puntosMin: number;
   puntosMax: number;
   /** El perjuicio estético se valora en su propia escala y se suma aparte. */
   estetico?: boolean;
   /** Términos extra para el buscador (sinónimos, lenguaje de paciente). */
-  alias?: string;
+  alias?: Record<Lang, string>;
 }
+
+const s = (
+  id: string,
+  zona: ZonaSecuela,
+  es: string,
+  en: string,
+  puntosMin: number,
+  puntosMax: number,
+  alias?: [string, string],
+  estetico?: boolean,
+): Secuela => ({
+  id,
+  zona,
+  nombre: { es, en },
+  puntosMin,
+  puntosMax,
+  ...(alias ? { alias: { es: alias[0], en: alias[1] } } : {}),
+  ...(estetico ? { estetico } : {}),
+});
 
 export const SECUELAS: ReadonlyArray<Secuela> = [
   // ── Columna y cuello ────────────────────────────────────────────────
-  { id: "cervicalgia", nombre: "Cervicalgia (dolor de cuello)", zona: "Columna y cuello", puntosMin: 1, puntosMax: 5, alias: "latigazo esguince cervical" },
-  { id: "dorsalgia", nombre: "Dorsalgia (dolor dorsal)", zona: "Columna y cuello", puntosMin: 1, puntosMax: 5, alias: "espalda" },
-  { id: "lumbalgia", nombre: "Lumbalgia (dolor lumbar)", zona: "Columna y cuello", puntosMin: 1, puntosMax: 5, alias: "espalda riñones" },
-  { id: "mov-cervical", nombre: "Limitación de movilidad cervical", zona: "Columna y cuello", puntosMin: 1, puntosMax: 10, alias: "cuello rigidez" },
-  { id: "mov-lumbar", nombre: "Limitación de movilidad lumbar", zona: "Columna y cuello", puntosMin: 1, puntosMax: 10 },
-  { id: "hernia-discal", nombre: "Hernia discal postraumática", zona: "Columna y cuello", puntosMin: 3, puntosMax: 12, alias: "disco" },
-  { id: "fractura-vertebral", nombre: "Secuela de fractura vertebral", zona: "Columna y cuello", puntosMin: 5, puntosMax: 20 },
-  { id: "latigazo", nombre: "Síndrome cervical postraumático", zona: "Columna y cuello", puntosMin: 1, puntosMax: 8, alias: "latigazo whiplash" },
+  s("cervicalgia", "columna", "Cervicalgia (dolor de cuello)", "Cervicalgia (neck pain)", 1, 5, ["latigazo esguince cervical", "whiplash neck sprain"]),
+  s("dorsalgia", "columna", "Dorsalgia (dolor dorsal)", "Dorsalgia (mid-back pain)", 1, 5, ["espalda", "back"]),
+  s("lumbalgia", "columna", "Lumbalgia (dolor lumbar)", "Lumbago (lower back pain)", 1, 5, ["espalda riñones", "back lumbar"]),
+  s("mov-cervical", "columna", "Limitación de movilidad cervical", "Restricted neck movement", 1, 10, ["cuello rigidez", "neck stiffness"]),
+  s("mov-lumbar", "columna", "Limitación de movilidad lumbar", "Restricted lower back movement", 1, 10),
+  s("hernia-discal", "columna", "Hernia discal postraumática", "Post-traumatic disc herniation", 3, 12, ["disco", "slipped disc"]),
+  s("fractura-vertebral", "columna", "Secuela de fractura vertebral", "Sequela of vertebral fracture", 5, 20),
+  s("latigazo", "columna", "Síndrome cervical postraumático", "Post-traumatic cervical syndrome", 1, 8, ["latigazo whiplash", "whiplash"]),
 
   // ── Extremidad superior ─────────────────────────────────────────────
-  { id: "hombro-doloroso", nombre: "Hombro doloroso", zona: "Extremidad superior", puntosMin: 1, puntosMax: 5 },
-  { id: "mov-hombro", nombre: "Limitación de movilidad de hombro", zona: "Extremidad superior", puntosMin: 1, puntosMax: 15 },
-  { id: "manguito", nombre: "Rotura del manguito de los rotadores", zona: "Extremidad superior", puntosMin: 3, puntosMax: 15, alias: "hombro tendón" },
-  { id: "clavicula", nombre: "Secuela de fractura de clavícula", zona: "Extremidad superior", puntosMin: 1, puntosMax: 8 },
-  { id: "mov-codo", nombre: "Limitación de movilidad de codo", zona: "Extremidad superior", puntosMin: 1, puntosMax: 12 },
-  { id: "muneca", nombre: "Secuela de fractura de muñeca", zona: "Extremidad superior", puntosMin: 1, puntosMax: 10 },
-  { id: "mov-muneca", nombre: "Limitación de movilidad de muñeca", zona: "Extremidad superior", puntosMin: 1, puntosMax: 10 },
-  { id: "dedos-mano", nombre: "Secuela en dedos de la mano", zona: "Extremidad superior", puntosMin: 1, puntosMax: 10 },
-  { id: "nervio-brazo", nombre: "Afectación nerviosa del brazo", zona: "Extremidad superior", puntosMin: 2, puntosMax: 20, alias: "radial cubital mediano hormigueo" },
+  s("hombro-doloroso", "superior", "Hombro doloroso", "Painful shoulder", 1, 5),
+  s("mov-hombro", "superior", "Limitación de movilidad de hombro", "Restricted shoulder movement", 1, 15),
+  s("manguito", "superior", "Rotura del manguito de los rotadores", "Rotator cuff tear", 3, 15, ["hombro tendón", "shoulder tendon"]),
+  s("clavicula", "superior", "Secuela de fractura de clavícula", "Sequela of collarbone fracture", 1, 8),
+  s("mov-codo", "superior", "Limitación de movilidad de codo", "Restricted elbow movement", 1, 12),
+  s("muneca", "superior", "Secuela de fractura de muñeca", "Sequela of wrist fracture", 1, 10),
+  s("mov-muneca", "superior", "Limitación de movilidad de muñeca", "Restricted wrist movement", 1, 10),
+  s("dedos-mano", "superior", "Secuela en dedos de la mano", "Sequela in the fingers", 1, 10),
+  s("nervio-brazo", "superior", "Afectación nerviosa del brazo", "Nerve damage in the arm", 2, 20, ["radial cubital mediano hormigueo", "radial ulnar median tingling numbness"]),
 
   // ── Extremidad inferior ─────────────────────────────────────────────
-  { id: "gonalgia", nombre: "Gonalgia (dolor de rodilla)", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 5, alias: "rodilla" },
-  { id: "menisco", nombre: "Lesión meniscal", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 10, alias: "rodilla" },
-  { id: "ligamentos-rodilla", nombre: "Rotura de ligamentos con inestabilidad", zona: "Extremidad inferior", puntosMin: 5, puntosMax: 15, alias: "rodilla cruzado" },
-  { id: "mov-rodilla", nombre: "Limitación de movilidad de rodilla", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 15 },
-  { id: "cadera", nombre: "Secuela de fractura de cadera", zona: "Extremidad inferior", puntosMin: 5, puntosMax: 25 },
-  { id: "mov-cadera", nombre: "Limitación de movilidad de cadera", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 15 },
-  { id: "tibia-perone", nombre: "Secuela de fractura de tibia o peroné", zona: "Extremidad inferior", puntosMin: 2, puntosMax: 15, alias: "pierna" },
-  { id: "mov-tobillo", nombre: "Limitación de movilidad de tobillo", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 12 },
-  { id: "pie", nombre: "Secuela de fractura de pie", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 12 },
-  { id: "acortamiento", nombre: "Acortamiento de extremidad inferior", zona: "Extremidad inferior", puntosMin: 1, puntosMax: 15, alias: "cojera pierna corta" },
-  { id: "dismetria-marcha", nombre: "Alteración de la marcha", zona: "Extremidad inferior", puntosMin: 2, puntosMax: 20, alias: "cojera andar" },
+  s("gonalgia", "inferior", "Gonalgia (dolor de rodilla)", "Gonalgia (knee pain)", 1, 5, ["rodilla", "knee"]),
+  s("menisco", "inferior", "Lesión meniscal", "Meniscal tear", 1, 10, ["rodilla", "knee"]),
+  s("ligamentos-rodilla", "inferior", "Rotura de ligamentos con inestabilidad", "Ligament tear with instability", 5, 15, ["rodilla cruzado", "knee cruciate ACL"]),
+  s("mov-rodilla", "inferior", "Limitación de movilidad de rodilla", "Restricted knee movement", 1, 15),
+  s("cadera", "inferior", "Secuela de fractura de cadera", "Sequela of hip fracture", 5, 25),
+  s("mov-cadera", "inferior", "Limitación de movilidad de cadera", "Restricted hip movement", 1, 15),
+  s("tibia-perone", "inferior", "Secuela de fractura de tibia o peroné", "Sequela of tibia or fibula fracture", 2, 15, ["pierna", "leg"]),
+  s("mov-tobillo", "inferior", "Limitación de movilidad de tobillo", "Restricted ankle movement", 1, 12),
+  s("pie", "inferior", "Secuela de fractura de pie", "Sequela of foot fracture", 1, 12),
+  s("acortamiento", "inferior", "Acortamiento de extremidad inferior", "Shortening of the lower limb", 1, 15, ["cojera pierna corta", "limp leg length"]),
+  s("dismetria-marcha", "inferior", "Alteración de la marcha", "Altered gait", 2, 20, ["cojera andar", "limp walking"]),
 
   // ── Cabeza y sentidos ───────────────────────────────────────────────
-  { id: "cefaleas", nombre: "Cefaleas postraumáticas", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 8, alias: "dolor de cabeza" },
-  { id: "vertigos", nombre: "Vértigos o inestabilidad", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 10, alias: "mareos" },
-  { id: "tce-leve", nombre: "Secuela de traumatismo craneal leve", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 10, alias: "TCE cabeza" },
-  { id: "tce-moderado", nombre: "Secuela de traumatismo craneal moderado", zona: "Cabeza y sentidos", puntosMin: 10, puntosMax: 30, alias: "TCE cabeza" },
-  { id: "memoria", nombre: "Trastornos de memoria o concentración", zona: "Cabeza y sentidos", puntosMin: 2, puntosMax: 20, alias: "cognitivo despistes" },
-  { id: "audicion", nombre: "Pérdida de agudeza auditiva", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 20, alias: "oído sordera" },
-  { id: "acufenos", nombre: "Acúfenos (pitidos en el oído)", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 8, alias: "tinnitus zumbido" },
-  { id: "vision", nombre: "Pérdida de agudeza visual", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 25, alias: "ojo vista" },
-  { id: "diplopia", nombre: "Diplopía (visión doble)", zona: "Cabeza y sentidos", puntosMin: 5, puntosMax: 20, alias: "ojo vista" },
-  { id: "olfato-gusto", nombre: "Pérdida de olfato o gusto", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 10 },
-  { id: "dientes", nombre: "Pérdida de piezas dentales", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 12, alias: "dientes muelas" },
-  { id: "mandibula", nombre: "Secuela de fractura mandibular", zona: "Cabeza y sentidos", puntosMin: 1, puntosMax: 15, alias: "mandíbula boca" },
+  s("cefaleas", "cabeza", "Cefaleas postraumáticas", "Post-traumatic headaches", 1, 8, ["dolor de cabeza", "headache migraine"]),
+  s("vertigos", "cabeza", "Vértigos o inestabilidad", "Vertigo or unsteadiness", 1, 10, ["mareos", "dizziness"]),
+  s("tce-leve", "cabeza", "Secuela de traumatismo craneal leve", "Sequela of mild head injury", 1, 10, ["TCE cabeza", "concussion head injury"]),
+  s("tce-moderado", "cabeza", "Secuela de traumatismo craneal moderado", "Sequela of moderate head injury", 10, 30, ["TCE cabeza", "brain head injury"]),
+  s("memoria", "cabeza", "Trastornos de memoria o concentración", "Memory or concentration problems", 2, 20, ["cognitivo despistes", "cognitive brain fog"]),
+  s("audicion", "cabeza", "Pérdida de agudeza auditiva", "Hearing loss", 1, 20, ["oído sordera", "ear deafness"]),
+  s("acufenos", "cabeza", "Acúfenos (pitidos en el oído)", "Tinnitus (ringing in the ears)", 1, 8, ["tinnitus zumbido", "ringing buzzing ear"]),
+  s("vision", "cabeza", "Pérdida de agudeza visual", "Loss of visual acuity", 1, 25, ["ojo vista", "eye sight vision"]),
+  s("diplopia", "cabeza", "Diplopía (visión doble)", "Diplopia (double vision)", 5, 20, ["ojo vista", "eye vision"]),
+  s("olfato-gusto", "cabeza", "Pérdida de olfato o gusto", "Loss of smell or taste", 1, 10),
+  s("dientes", "cabeza", "Pérdida de piezas dentales", "Loss of teeth", 1, 12, ["dientes muelas", "teeth dental"]),
+  s("mandibula", "cabeza", "Secuela de fractura mandibular", "Sequela of jaw fracture", 1, 15, ["mandíbula boca", "jaw mouth"]),
 
   // ── Tórax y abdomen ─────────────────────────────────────────────────
-  { id: "costillas", nombre: "Secuela de fractura costal o esternal", zona: "Tórax y abdomen", puntosMin: 1, puntosMax: 8, alias: "costillas pecho" },
-  { id: "respiratoria-leve", nombre: "Insuficiencia respiratoria leve", zona: "Tórax y abdomen", puntosMin: 5, puntosMax: 15 },
-  { id: "pelvis", nombre: "Secuela de fractura de pelvis", zona: "Tórax y abdomen", puntosMin: 3, puntosMax: 20 },
-  { id: "abdominal", nombre: "Secuela de lesión de víscera abdominal", zona: "Tórax y abdomen", puntosMin: 3, puntosMax: 25, alias: "bazo hígado riñón" },
+  s("costillas", "tronco", "Secuela de fractura costal o esternal", "Sequela of rib or sternum fracture", 1, 8, ["costillas pecho", "ribs chest"]),
+  s("respiratoria-leve", "tronco", "Insuficiencia respiratoria leve", "Mild respiratory impairment", 5, 15),
+  s("pelvis", "tronco", "Secuela de fractura de pelvis", "Sequela of pelvic fracture", 3, 20),
+  s("abdominal", "tronco", "Secuela de lesión de víscera abdominal", "Sequela of abdominal organ injury", 3, 25, ["bazo hígado riñón", "spleen liver kidney"]),
 
   // ── General ─────────────────────────────────────────────────────────
-  { id: "osteosintesis", nombre: "Material de osteosíntesis (placas o tornillos)", zona: "General", puntosMin: 1, puntosMax: 5, alias: "placas tornillos hierros" },
-  { id: "artrosis", nombre: "Agravación de artrosis previa", zona: "General", puntosMin: 1, puntosMax: 10 },
-  { id: "algodistrofia", nombre: "Síndrome de dolor regional complejo", zona: "General", puntosMin: 5, puntosMax: 25, alias: "algodistrofia sudeck" },
-  { id: "estres-postraumatico", nombre: "Trastorno de estrés postraumático", zona: "General", puntosMin: 1, puntosMax: 15, alias: "psicológico ansiedad miedo a conducir" },
-  { id: "trastorno-sueno", nombre: "Trastorno del sueño postraumático", zona: "General", puntosMin: 1, puntosMax: 8, alias: "insomnio dormir" },
+  s("osteosintesis", "general", "Material de osteosíntesis (placas o tornillos)", "Internal fixation hardware (plates or screws)", 1, 5, ["placas tornillos hierros", "plates screws metalwork"]),
+  s("artrosis", "general", "Agravación de artrosis previa", "Aggravation of pre-existing osteoarthritis", 1, 10),
+  s("algodistrofia", "general", "Síndrome de dolor regional complejo", "Complex regional pain syndrome", 5, 25, ["algodistrofia sudeck", "CRPS sudeck"]),
+  s("estres-postraumatico", "general", "Trastorno de estrés postraumático", "Post-traumatic stress disorder", 1, 15, ["psicológico ansiedad miedo a conducir", "PTSD anxiety fear of driving"]),
+  s("trastorno-sueno", "general", "Trastorno del sueño postraumático", "Post-traumatic sleep disorder", 1, 8, ["insomnio dormir", "insomnia sleep"]),
 
   // ── Perjuicio estético (escala propia, se suma aparte) ──────────────
-  { id: "estetico-ligero", nombre: "Perjuicio estético ligero", zona: "Perjuicio estético", puntosMin: 1, puntosMax: 6, estetico: true, alias: "cicatriz marca pequeña" },
-  { id: "estetico-moderado", nombre: "Perjuicio estético moderado", zona: "Perjuicio estético", puntosMin: 7, puntosMax: 12, estetico: true, alias: "cicatriz visible" },
-  { id: "estetico-medio", nombre: "Perjuicio estético medio", zona: "Perjuicio estético", puntosMin: 13, puntosMax: 18, estetico: true, alias: "cicatriz importante" },
-  { id: "estetico-importante", nombre: "Perjuicio estético importante", zona: "Perjuicio estético", puntosMin: 19, puntosMax: 24, estetico: true, alias: "cicatriz grave desfiguración" },
+  s("estetico-ligero", "estetico", "Perjuicio estético ligero", "Slight cosmetic damage", 1, 6, ["cicatriz marca pequeña", "scar small mark"], true),
+  s("estetico-moderado", "estetico", "Perjuicio estético moderado", "Moderate cosmetic damage", 7, 12, ["cicatriz visible", "visible scar"], true),
+  s("estetico-medio", "estetico", "Perjuicio estético medio", "Medium cosmetic damage", 13, 18, ["cicatriz importante", "significant scar"], true),
+  s("estetico-importante", "estetico", "Perjuicio estético importante", "Major cosmetic damage", 19, 24, ["cicatriz grave desfiguración", "severe scar disfigurement"], true),
 ];
 
 /** Orden en que se muestran los grupos en el paso 3. */
 export const ORDEN_ZONAS: ReadonlyArray<ZonaSecuela> = [
-  "Columna y cuello",
-  "Extremidad superior",
-  "Extremidad inferior",
-  "Cabeza y sentidos",
-  "Tórax y abdomen",
-  "General",
-  "Perjuicio estético",
+  "columna",
+  "superior",
+  "inferior",
+  "cabeza",
+  "tronco",
+  "general",
+  "estetico",
 ];
