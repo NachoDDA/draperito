@@ -2,8 +2,30 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import type { Lang } from "@/lib/i18n";
 
 const STORAGE_KEY = "cookie-banner-dismissed";
+
+const COPY = {
+  es: {
+    aria: "Aviso de cookies",
+    titulo: "Sobre cookies y datos",
+    texto:
+      "Esta web no instala cookies propias ni utiliza herramientas de analítica. Al reservar una cita, se abre un módulo de Cal.com que sí puede instalar cookies en su propio dominio.",
+    enlaceCookies: "Política de cookies",
+    boton: "Entendido",
+    enlacePrivacidad: "Política de privacidad",
+  },
+  en: {
+    aria: "Cookie notice",
+    titulo: "About cookies and data",
+    texto:
+      "This site sets no cookies of its own and uses no analytics tools. When you book an appointment, a Cal.com module opens that may set cookies on its own domain.",
+    enlaceCookies: "Cookie policy (ES)",
+    boton: "Got it",
+    enlacePrivacidad: "Privacy policy (ES)",
+  },
+} satisfies Record<Lang, unknown>;
 
 /**
  * Lightweight informational notice — this site stores no own cookies. The
@@ -15,7 +37,8 @@ const STORAGE_KEY = "cookie-banner-dismissed";
  * Because we only store a single non-personal boolean flag, this falls within
  * the "estrictamente necesarias" exception.
  */
-export function CookieBanner() {
+export function CookieBanner({ lang = "es" }: { lang?: Lang }) {
+  const c = COPY[lang];
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -44,7 +67,7 @@ export function CookieBanner() {
   return (
     <div
       role="dialog"
-      aria-label="Aviso de cookies"
+      aria-label={c.aria}
       className="fixed left-4 right-4 bottom-4 md:left-6 md:bottom-6 md:right-auto md:max-w-md z-[60]"
     >
       <div
@@ -56,20 +79,18 @@ export function CookieBanner() {
             className="font-serif text-lg md:text-xl text-white mb-2"
             style={{ letterSpacing: "-0.015em" }}
           >
-            Sobre cookies y datos
+            {c.titulo}
           </div>
           <p
             className="text-[13.5px] leading-[1.55]"
             style={{ color: "#B8C0CE" }}
           >
-            Esta web no instala cookies propias ni utiliza herramientas de
-            analítica. Al reservar una cita, se abre un módulo de Cal.com que
-            sí puede instalar cookies en su propio dominio.{" "}
+            {c.texto}{" "}
             <Link
               href="/politica-de-cookies"
               className="underline hover:text-white"
             >
-              Política de cookies
+              {c.enlaceCookies}
             </Link>
             .
           </p>
@@ -80,14 +101,14 @@ export function CookieBanner() {
             onClick={dismiss}
             className="bg-accent-ink hover:bg-ink text-white text-sm font-medium px-5 py-2.5 rounded-[2px] transition-colors"
           >
-            Entendido
+            {c.boton}
           </button>
           <Link
             href="/politica-de-privacidad"
             className="text-[13px] hover:text-white"
             style={{ color: "#B8C0CE" }}
           >
-            Política de privacidad
+            {c.enlacePrivacidad}
           </Link>
         </div>
       </div>

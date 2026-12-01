@@ -2,50 +2,104 @@ import { BookingCTA } from "@/components/shared/BookingCTA";
 import { Eyebrow } from "@/components/shared/Eyebrow";
 import { Icon } from "@/components/shared/Icon";
 import { CAL_VALORACION_LINK, CAL_VALORACION_URL } from "@/lib/config";
+import type { Lang } from "@/lib/i18n";
 
-const STEPS = [
-  {
-    n: "01",
-    t: "Dudas rápidas",
-    via: "WhatsApp",
-    desc: "Resolvemos preguntas generales sobre el proceso. Aquí no se valora el caso.",
-    price: "Gratis",
-    highlight: false,
+const COPY = {
+  es: {
+    eyebrow: "03 — Cómo trabajo tu caso",
+    h2: "Cuatro niveles, sin sorpresas económicas",
+    lead: "Cada paso tiene un coste claro antes de empezar. Solo se avanza al siguiente cuando tiene sentido para ti.",
+    nivel: "NIVEL",
+    coste: "COSTE",
+    nota: "* Los 50 € de la valoración se descontarían del precio del informe pericial si decidimos seguir adelante.",
+    cta: "Reservar valoración",
+    steps: [
+      {
+        n: "01",
+        t: "Dudas rápidas",
+        via: "WhatsApp",
+        desc: "Resolvemos preguntas generales sobre el proceso. Aquí no se valora el caso.",
+        price: "Gratis",
+        highlight: false,
+      },
+      {
+        n: "02",
+        t: "Valoro tu caso",
+        via: "Reunión telemática",
+        desc: "Consulta de valoración de 20 minutos con la Dra. Clara Vidal Millet. Esta valoración tiene un coste de 50 € (se descuentan del informe si finalmente se realiza).",
+        price: "50 €",
+        highlight: true,
+      },
+      {
+        n: "03",
+        t: "Informe pericial",
+        via: "Análisis completo",
+        desc: "Si seguimos, redacto el informe pericial firmado, listo para tu abogado o procedimiento.",
+        price: "Desde 500 €*",
+        highlight: false,
+      },
+      {
+        n: "04",
+        t: "Defensa en sala",
+        via: "Ratificación judicial",
+        desc: "Si el caso va a juicio, ratifico el informe ante el tribunal y respondo al contrainterrogatorio.",
+        price: "300 €",
+        highlight: false,
+      },
+    ],
   },
-  {
-    n: "02",
-    t: "Valoro tu caso",
-    via: "Reunión telemática",
-    desc: "Consulta de valoración de 20 minutos con la Dra. Clara Vidal Millet. Esta valoración tiene un coste de 50 € (se descuentan del informe si finalmente se realiza).",
-    price: "50 €",
-    highlight: true,
+  en: {
+    eyebrow: "03 — How I handle your case",
+    h2: "Four levels, no financial surprises",
+    lead: "Every step has a clear price before it starts. You only move to the next one when it makes sense for you.",
+    nivel: "LEVEL",
+    coste: "COST",
+    nota: "* The €50 assessment fee is deducted from the price of the expert report if we go ahead.",
+    cta: "Book assessment",
+    steps: [
+      {
+        n: "01",
+        t: "Quick questions",
+        via: "WhatsApp",
+        desc: "General questions about the process. Your case is not assessed here.",
+        price: "Free",
+        highlight: false,
+      },
+      {
+        n: "02",
+        t: "I assess your case",
+        via: "Video consultation",
+        desc: "A 20-minute assessment with Dr Clara Vidal Millet. It costs €50, deducted from the report if you go on to commission one.",
+        price: "€50",
+        highlight: true,
+      },
+      {
+        n: "03",
+        t: "Expert report",
+        via: "Full analysis",
+        desc: "If we continue, I write and sign the medico-legal report, ready for your solicitor or for proceedings.",
+        price: "From €500*",
+        highlight: false,
+      },
+      {
+        n: "04",
+        t: "Defence in court",
+        via: "Expert testimony",
+        desc: "If the case goes to trial, I ratify the report before the court and answer cross-examination.",
+        price: "€300",
+        highlight: false,
+      },
+    ],
   },
-  {
-    n: "03",
-    t: "Informe pericial",
-    via: "Análisis completo",
-    desc: "Si seguimos, redacto el informe pericial firmado, listo para tu abogado o procedimiento.",
-    price: "Desde 500 €*",
-    highlight: false,
-  },
-  {
-    n: "04",
-    t: "Defensa en sala",
-    via: "Ratificación judicial",
-    desc: "Si el caso va a juicio, ratifico el informe ante el tribunal y respondo al contrainterrogatorio.",
-    price: "300 €",
-    highlight: false,
-  },
-];
+} satisfies Record<Lang, unknown>;
 
-export function HowIWork() {
+export function HowIWork({ lang = "es" }: { lang?: Lang }) {
+  const c = COPY[lang];
+
   return (
-    <section
-      id="servicios"
-      className="bg-paper-alt border-b border-line reveal"
-    >
+    <section id="servicios" className="bg-paper-alt border-b border-line reveal">
       <div className="wrap py-16 md:py-24" id="reservar">
-        <Eyebrow className="mb-3.5">02 — Cómo trabajo tu caso</Eyebrow>
+        <Eyebrow className="mb-3.5">{c.eyebrow}</Eyebrow>
         <h2
           className="font-serif text-ink max-w-[720px] mb-2"
           style={{
@@ -53,15 +107,14 @@ export function HowIWork() {
             letterSpacing: "-0.02em",
           }}
         >
-          Cuatro niveles, sin sorpresas económicas
+          {c.h2}
         </h2>
         <p className="text-base text-mute max-w-[680px] mb-12 md:mb-14">
-          Cada paso tiene un coste claro antes de empezar. Solo se avanza al
-          siguiente cuando tiene sentido para ti.
+          {c.lead}
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {STEPS.map((s) => (
+          {c.steps.map((s) => (
             <div
               key={s.n}
               className={`p-6 md:p-7 flex flex-col gap-3.5 min-h-[280px] border ${
@@ -76,7 +129,7 @@ export function HowIWork() {
                 }`}
                 style={s.highlight ? { color: "#E5C9BD" } : undefined}
               >
-                NIVEL {s.n}
+                {c.nivel} {s.n}
               </div>
               <div
                 className={`font-serif text-[22px] leading-[1.15] ${
@@ -118,7 +171,7 @@ export function HowIWork() {
                   }`}
                   style={s.highlight ? { color: "#9FA9BA" } : undefined}
                 >
-                  COSTE
+                  {c.coste}
                 </span>
                 <span
                   className={`font-serif text-[22px] ${
@@ -139,10 +192,7 @@ export function HowIWork() {
         >
           <Icon name="star" size={18} color="var(--accent)" />
           <p className="text-sm text-body">
-            <strong className="text-ink font-semibold">
-              * Los 50 € de la valoración se descontarían del precio del
-              informe pericial si decidimos seguir adelante.
-            </strong>
+            <strong className="text-ink font-semibold">{c.nota}</strong>
           </p>
         </div>
 
@@ -154,7 +204,7 @@ export function HowIWork() {
             size="lg"
             icon={<Icon name="arrow" size={16} color="#fff" />}
           >
-            Reservar valoración
+            {c.cta}
           </BookingCTA>
         </div>
       </div>

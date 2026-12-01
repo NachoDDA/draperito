@@ -27,6 +27,18 @@ export const CAL_ABOGADOS_LINK = "clara-vidal-millet-ym8li5/despachos";
 export const CAL_VALORACION_URL = `https://cal.eu/${CAL_VALORACION_LINK}`;
 export const CAL_ABOGADOS_URL = `https://cal.eu/${CAL_ABOGADOS_LINK}`;
 
+// Campo del formulario de reserva donde la calculadora deja su resumen.
+//
+// `notes` es el campo «Additional notes» que Cal.com trae de serie en todos los
+// tipos de evento, así que esto funciona sin tocar nada en el panel. El
+// identificador tiene que coincidir EXACTAMENTE: si no existe, Cal.com descarta
+// el prefill en silencio y la reserva sigue funcionando igual.
+//
+// Si algún día se crea una pregunta dedicada (para que el resumen no comparta
+// sitio con lo que quiera escribir el paciente), basta cambiar esta constante
+// por el identificador de ese campo.
+export const CAL_CAMPO_RESUMEN = "notes";
+
 export function valoracionHref(): string {
   return CAL_VALORACION_URL || "#reservar";
 }
@@ -64,4 +76,8 @@ export const LLM_ALTERNATE_TYPES = {
 
 export const LLM_ALTERNATE_ABOGADOS_TYPES = {
   "text/markdown": "/abogados/llms.txt",
+} as const;
+
+export const LLM_ALTERNATE_CALCULADORA_TYPES = {
+  "text/markdown": "/calculadora-indemnizacion/llms.txt",
 } as const;

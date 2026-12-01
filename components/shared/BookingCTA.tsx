@@ -49,6 +49,14 @@ type Props = {
   calLink: string;
   fallbackHref: string;
   children: ReactNode;
+  /**
+   * Valores para prerrellenar campos del formulario de reserva, por slug de la
+   * pregunta configurada en Cal.com. Viajan dentro del iframe que construye el
+   * embed: no aparecen en la barra de direcciones, ni en el historial, ni en la
+   * cabecera Referer. Aun así, Cal.com los almacena y los incluye en el email
+   * de notificación — solo pasar datos con consentimiento explícito.
+   */
+  prefill?: Record<string, string>;
   variant?: Variant;
   size?: Size;
   icon?: ReactNode;
@@ -60,6 +68,7 @@ export function BookingCTA({
   calLink,
   fallbackHref,
   children,
+  prefill,
   ...buttonProps
 }: Props) {
   const [opening, setOpening] = useState(false);
@@ -70,7 +79,7 @@ export function BookingCTA({
     setOpening(true);
     try {
       const cal = await loadCal();
-      cal("modal", { calLink });
+      cal("modal", prefill ? { calLink, config: prefill } : { calLink });
     } catch {
       window.location.assign(fallbackHref);
     } finally {

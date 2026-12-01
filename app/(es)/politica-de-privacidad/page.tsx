@@ -72,7 +72,40 @@ export default function PrivacidadPage() {
         Médica).
       </p>
 
-      <h2>4. Finalidades y bases legales del tratamiento</h2>
+      <h2>4. Calculadora de indemnización</h2>
+      <p>
+        Este sitio ofrece una calculadora que estima de forma orientativa la
+        indemnización que podría corresponder tras un accidente de tráfico. Los
+        datos que introduces en ella —días de baja, intervenciones quirúrgicas y
+        secuelas— son <strong>datos relativos a la salud</strong> y reciben el
+        tratamiento reforzado descrito en el apartado anterior.
+      </p>
+      <p>
+        <strong>El cálculo se ejecuta íntegramente en tu navegador.</strong> Las
+        respuestas no se envían a ningún servidor propio ni se almacenan en
+        ninguna base de datos. Se conservan únicamente en el almacenamiento de
+        sesión de tu dispositivo, para que no pierdas lo introducido si recargas
+        la página, y se borran al cerrar la pestaña.
+      </p>
+      <p>
+        Al final del cálculo puedes decidir, mediante una{" "}
+        <strong>casilla de consentimiento explícito y desmarcable</strong>, si
+        quieres que un resumen de la estimación se envíe junto con tu reserva de
+        cita. Si la marcas, ese resumen se transmite a{" "}
+        <strong>Cal.com, Inc.</strong> (instancia europea) como parte de los
+        datos de la reserva, y queda incluido en el correo de notificación de la
+        cita. Si no la marcas, la reserva se realiza igualmente y no se
+        transmite ninguna información sobre tus lesiones. La base legal es tu{" "}
+        <strong>consentimiento explícito</strong> (art. 9.2.a RGPD), revocable
+        en cualquier momento.
+      </p>
+      <p>
+        La estimación es orientativa, no constituye acto médico ni asesoramiento
+        jurídico, no tiene valor legal y no vincula a ninguna entidad
+        aseguradora.
+      </p>
+
+      <h2>5. Finalidades y bases legales del tratamiento</h2>
       <table>
         <thead>
           <tr>
@@ -125,7 +158,7 @@ export default function PrivacidadPage() {
         </tbody>
       </table>
 
-      <h2>5. Plazos de conservación</h2>
+      <h2>6. Plazos de conservación</h2>
       <ul>
         <li>
           <strong>Historia clínica y documentación asistencial:</strong> mínimo
@@ -148,7 +181,7 @@ export default function PrivacidadPage() {
         </li>
       </ul>
 
-      <h2>6. Destinatarios y encargados del tratamiento</h2>
+      <h2>7. Destinatarios y encargados del tratamiento</h2>
       <p>
         No se cede información a terceros salvo obligación legal. Para la
         prestación del servicio, intervienen los siguientes{" "}
@@ -167,7 +200,8 @@ export default function PrivacidadPage() {
         </li>
         <li>
           <strong>Cal.com, Inc.</strong> (instancia europea cal.eu) — gestión
-          de reservas de cita.
+          de reservas de cita. Si autorizas expresamente el envío del resumen
+          de la calculadora, este encargado tratará también esa información.
         </li>
       </ul>
       <p>Adicionalmente, los datos podrán comunicarse a:</p>
@@ -184,7 +218,7 @@ export default function PrivacidadPage() {
         </li>
       </ul>
 
-      <h2>7. Transferencias internacionales</h2>
+      <h2>8. Transferencias internacionales</h2>
       <p>
         El alojamiento del sitio web se realiza en <strong>Vercel Inc.</strong>{" "}
         (Estados Unidos). Esta transferencia cuenta con las garantías adecuadas
@@ -197,7 +231,7 @@ export default function PrivacidadPage() {
         europea.
       </p>
 
-      <h2>8. Derechos del interesado</h2>
+      <h2>9. Derechos del interesado</h2>
       <p>El usuario puede ejercer en cualquier momento los siguientes derechos:</p>
       <ul>
         <li>
@@ -231,7 +265,7 @@ export default function PrivacidadPage() {
         ejercita y adjuntando copia de un documento identificativo.
       </p>
 
-      <h2>9. Reclamaciones ante la autoridad de control</h2>
+      <h2>10. Reclamaciones ante la autoridad de control</h2>
       <p>
         Si el usuario considera que el tratamiento de sus datos no se ajusta a
         la normativa, puede presentar una reclamación ante la{" "}
@@ -243,7 +277,7 @@ export default function PrivacidadPage() {
         .
       </p>
 
-      <h2>10. Medidas de seguridad</h2>
+      <h2>11. Medidas de seguridad</h2>
       <p>
         Se aplican medidas técnicas y organizativas apropiadas al nivel de
         riesgo del tratamiento de datos de salud: cifrado en tránsito

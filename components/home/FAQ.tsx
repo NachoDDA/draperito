@@ -1,8 +1,14 @@
 import { Eyebrow } from "@/components/shared/Eyebrow";
 import { FAQ_LONG, FAQ_SHORT } from "@/lib/faq";
+import type { Lang } from "@/lib/i18n";
 
-type ShortQA = (typeof FAQ_SHORT)[number];
-type LongQA = (typeof FAQ_LONG)[number];
+type ShortQA = { q: string; a: string };
+type LongQA = { q: string; paras: string[] };
+
+const COPY = {
+  es: { eyebrow: "06 — Antes de reservar", h2: "Preguntas frecuentes" },
+  en: { eyebrow: "06 — Before you book", h2: "Frequently asked questions" },
+} satisfies Record<Lang, unknown>;
 
 function ShortCard({ o, className = "" }: { o: ShortQA; className?: string }) {
   return (
@@ -41,11 +47,15 @@ function LongCard({ b, className = "" }: { b: LongQA; className?: string }) {
   );
 }
 
-export function FAQ() {
+export function FAQ({ lang = "es" }: { lang?: Lang }) {
+  const c = COPY[lang];
+  const cortas = FAQ_SHORT[lang];
+  const largas = FAQ_LONG[lang];
+
   return (
     <section id="faq" className="bg-paper-alt border-b border-line reveal">
       <div className="wrap py-16 md:py-24">
-        <Eyebrow className="mb-3.5">05 — Antes de reservar</Eyebrow>
+        <Eyebrow className="mb-3.5">{c.eyebrow}</Eyebrow>
         <h2
           className="font-serif text-ink max-w-[760px] mb-12"
           style={{
@@ -54,33 +64,32 @@ export function FAQ() {
             lineHeight: 1.1,
           }}
         >
-          Preguntas frecuentes
+          {c.h2}
         </h2>
 
-        {/* Mobile: single column, natural order (5 short, then 2 long). */}
+        {/* Móvil: una columna, orden natural (5 cortas, luego 2 largas). */}
         <div className="grid grid-cols-1 border-t border-l border-line md:hidden">
-          {FAQ_SHORT.map((o, i) => (
+          {cortas.map((o, i) => (
             <ShortCard key={i} o={o} className="border-r border-b border-line" />
           ))}
-          {FAQ_LONG.map((b, i) => (
+          {largas.map((b, i) => (
             <LongCard key={i} b={b} className="border-r border-b border-line" />
           ))}
         </div>
 
-        {/* Desktop: two independent column stacks so the long blocks pack
-            tightly (masonry) — "¿Por qué…?" rises beside the short questions
-            and the empty space falls to the bottom-right. */}
+        {/* Escritorio: dos columnas independientes para que los bloques largos
+            encajen apretados (masonry) y el hueco caiga abajo a la derecha. */}
         <div className="hidden md:grid grid-cols-2 border-t border-l border-line">
           <div className="border-r border-line flex flex-col">
-            <ShortCard o={FAQ_SHORT[0]} className="border-b border-line" />
-            <ShortCard o={FAQ_SHORT[2]} className="border-b border-line" />
-            <ShortCard o={FAQ_SHORT[4]} className="border-b border-line" />
-            <LongCard b={FAQ_LONG[0]} className="border-b border-line" />
+            <ShortCard o={cortas[0]} className="border-b border-line" />
+            <ShortCard o={cortas[2]} className="border-b border-line" />
+            <ShortCard o={cortas[4]} className="border-b border-line" />
+            <LongCard b={largas[0]} className="border-b border-line" />
           </div>
           <div className="border-r border-line flex flex-col">
-            <ShortCard o={FAQ_SHORT[1]} className="border-b border-line" />
-            <ShortCard o={FAQ_SHORT[3]} className="border-b border-line" />
-            <LongCard b={FAQ_LONG[1]} className="border-b border-line" />
+            <ShortCard o={cortas[1]} className="border-b border-line" />
+            <ShortCard o={cortas[3]} className="border-b border-line" />
+            <LongCard b={largas[1]} className="border-b border-line" />
           </div>
         </div>
       </div>
