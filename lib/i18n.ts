@@ -28,6 +28,7 @@ export type ClaveRuta =
   | "abogados"
   | "calculadora"
   | "valencia"
+  | "alzira"
   | "alicante"
   | "madrid"
   | "murcia";
@@ -45,6 +46,7 @@ export const RUTAS: readonly Ruta[] = [
   { clave: "calculadora", es: "/calculadora-indemnizacion", en: "/en/compensation-calculator", prioridad: 0.9 },
   { clave: "abogados", es: "/abogados", en: "/en/for-lawyers", prioridad: 0.8 },
   { clave: "valencia", es: "/perito-medico-valencia", en: "/en/medical-expert-valencia", prioridad: 0.8 },
+  { clave: "alzira", es: "/perito-medico-alzira", en: "/en/medical-expert-alzira", prioridad: 0.8 },
   { clave: "alicante", es: "/perito-medico-alicante", en: "/en/medical-expert-alicante", prioridad: 0.8 },
   { clave: "madrid", es: "/perito-medico-madrid", en: "/en/medical-expert-madrid", prioridad: 0.8 },
   { clave: "murcia", es: "/perito-medico-murcia", en: "/en/medical-expert-murcia", prioridad: 0.8 },
@@ -90,12 +92,13 @@ export function alternativasHreflang(clave: ClaveRuta, siteUrl: string) {
   };
 }
 
-/** Las cuatro ciudades, en el orden en que se muestran. */
-export const CIUDADES = ["valencia", "alicante", "madrid", "murcia"] as const;
+/** Las cinco zonas con consulta, en el orden en que se muestran. */
+export const CIUDADES = ["valencia", "alzira", "alicante", "madrid", "murcia"] as const;
 export type Ciudad = (typeof CIUDADES)[number];
 
 export const NOMBRE_CIUDAD: Record<Ciudad, string> = {
   valencia: "Valencia",
+  alzira: "Alzira",
   alicante: "Alicante",
   madrid: "Madrid",
   murcia: "Murcia",

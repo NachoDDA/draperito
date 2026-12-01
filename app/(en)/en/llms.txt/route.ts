@@ -33,9 +33,10 @@ Core services:
 Video assessment from anywhere in Spain; in-person examination and court testimony in these areas.
 
 - [Medical expert witness in Valencia](https://draperito.com/en/medical-expert-valencia): in-person practice at C/ Cirilo Amorós, 57. Testimony at the Valencia courts with no surcharge.
-- [Medical expert witness in Alicante](https://draperito.com/en/medical-expert-alicante): Alicante, Elche, Benidorm and Dénia. Assessment and reports in English, for the large expatriate community.
-- [Medical expert witness in Madrid](https://draperito.com/en/medical-expert-madrid): trained at Hospital Gregorio Marañón. Travel costed in writing beforehand.
-- [Medical expert witness in Murcia](https://draperito.com/en/medical-expert-murcia): Murcia and Cartagena. Assessment and reports in English.
+- [Medical expert witness in Alzira](https://draperito.com/en/medical-expert-alzira): practice on Av. Luis Suñer. Consultant at Hospital de la Ribera; testimony at the Alzira courts with no surcharge.
+- [Medical expert witness in Alicante](https://draperito.com/en/medical-expert-alicante): practice on Carrer Alemania, 36, covering Elche, Benidorm and Dénia. Assessment and reports in English, for the large expatriate community.
+- [Medical expert witness in Madrid](https://draperito.com/en/medical-expert-madrid): practice on Calle José Ortega y Gasset, 60. Trained at Hospital Gregorio Marañón.
+- [Medical expert witness in Murcia](https://draperito.com/en/medical-expert-murcia): practice on Calle Periodista Nicolás Ortega Pagán, 4, covering Cartagena. Assessment and reports in English.
 
 ## For English speakers injured in Spain
 

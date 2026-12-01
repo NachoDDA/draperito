@@ -38,9 +38,10 @@ Servicios principales:
 Valoración telemática desde cualquier punto de España; exploración presencial y ratificación judicial en estas zonas.
 
 - [Perito médico en Valencia](https://draperito.com/perito-medico-valencia): consulta presencial en C/ Cirilo Amorós, 57. Ratificación en los juzgados de Valencia sin recargo.
-- [Perito médico en Alicante](https://draperito.com/perito-medico-alicante): Alicante, Elche, Benidorm y Dénia. Atención e informes en inglés.
-- [Perito médico en Madrid](https://draperito.com/perito-medico-madrid): residencia formativa en el Hospital Gregorio Marañón. Desplazamiento acordado por escrito.
-- [Perito médico en Murcia](https://draperito.com/perito-medico-murcia): Murcia y Cartagena. Atención e informes en inglés.
+- [Perito médico en Alzira](https://draperito.com/perito-medico-alzira): consulta en Av. Luis Suñer. Médico adjunto del Hospital de la Ribera; ratificación en los juzgados de Alzira sin recargo.
+- [Perito médico en Alicante](https://draperito.com/perito-medico-alicante): consulta en Carrer Alemania, 36. Alicante, Elche, Benidorm y Dénia. Atención e informes en inglés.
+- [Perito médico en Madrid](https://draperito.com/perito-medico-madrid): consulta en Calle José Ortega y Gasset, 60. Residencia formativa en el Hospital Gregorio Marañón.
+- [Perito médico en Murcia](https://draperito.com/perito-medico-murcia): consulta en Calle Periodista Nicolás Ortega Pagán, 4. Murcia y Cartagena. Atención e informes en inglés.
 
 ## Versión en inglés
 

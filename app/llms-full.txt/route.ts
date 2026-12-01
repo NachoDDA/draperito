@@ -359,20 +359,25 @@ URL: https://draperito.com/perito-medico-valencia · EN: https://draperito.com/e
 
 Consulta presencial en C/ Cirilo Amorós, 57, 46004 Valencia. Es donde Clara pasa consulta y donde está el grueso de su trabajo pericial. Ratificación en los juzgados de Valencia y Audiencia Provincial sin recargo por desplazamiento. Plazos de entrega más cortos que en el resto de zonas.
 
+## Alzira
+URL: https://draperito.com/perito-medico-alzira · EN: https://draperito.com/en/medical-expert-alzira
+
+Consulta presencial en Av. Luis Suñer, 46600 Alzira (Valencia). Clara es médico adjunto del Hospital de la Ribera, en la Unidad de Musculoesquelético de Rehabilitación y en la Unidad del Dolor, de modo que su práctica clínica diaria es con pacientes de la comarca. Ratificación en los juzgados de Alzira y Audiencia Provincial de Valencia sin recargo por desplazamiento.
+
 ## Alicante
 URL: https://draperito.com/perito-medico-alicante · EN: https://draperito.com/en/medical-expert-alicante
 
-Alicante, Elche, Benidorm y Dénia. Comunidad Valenciana, por lo que la ratificación está cubierta por los honorarios ordinarios. Alta proporción de lesionados extranjeros en la Marina Baixa y la Vega Baja: consulta e informes disponibles en inglés.
+Consulta presencial en Carrer Alemania, 36, 03003 Alicante. Cubre además Elche, Benidorm y Dénia. Comunidad Valenciana, por lo que la ratificación está cubierta por los honorarios ordinarios. Alta proporción de lesionados extranjeros en la Marina Baixa y la Vega Baja: consulta e informes disponibles en inglés.
 
 ## Madrid
 URL: https://draperito.com/perito-medico-madrid · EN: https://draperito.com/en/medical-expert-madrid
 
-Clara hizo la residencia de Medicina Física y Rehabilitación en el Hospital Gregorio Marañón, por lo que conoce los circuitos asistenciales de la comunidad y cómo se documentan las lesiones en sus hospitales. Valoración inicial telemática; exploración presencial y ratificación con honorarios de desplazamiento acordados por escrito antes de aceptar el encargo.
+Clara hizo la residencia de Medicina Física y Rehabilitación en el Hospital Gregorio Marañón, por lo que conoce los circuitos asistenciales de la comunidad y cómo se documentan las lesiones en sus hospitales. Consulta presencial en Calle José Ortega y Gasset, 60, 28006 Madrid (barrio de Salamanca). La valoración inicial puede ser telemática; la exploración presencial y la ratificación ante los juzgados de Madrid no dependen de un desplazamiento desde Valencia.
 
 ## Murcia
 URL: https://draperito.com/perito-medico-murcia · EN: https://draperito.com/en/medical-expert-murcia
 
-Murcia y Cartagena, dentro del radio habitual por cercanía con la provincia de Alicante. Alta proporción de lesionados extranjeros en la costa: consulta e informes disponibles en inglés.
+Consulta presencial en Calle Periodista Nicolás Ortega Pagán, 4, 30003 Murcia. Cubre además Cartagena, dentro del radio habitual por cercanía con la provincia de Alicante. Alta proporción de lesionados extranjeros en la costa: consulta e informes disponibles en inglés.
 
 ---
 
@@ -384,7 +389,7 @@ Toda la web, salvo los textos legales, está disponible en inglés bajo /en. Los
 - Home: https://draperito.com/en
 - Calculadora: https://draperito.com/en/compensation-calculator
 - Para abogados: https://draperito.com/en/for-lawyers
-- Localizaciones: /en/medical-expert-valencia · -alicante · -madrid · -murcia
+- Localizaciones: /en/medical-expert-valencia · -alzira · -alicante · -madrid · -murcia
 `;
 
 export async function GET() {

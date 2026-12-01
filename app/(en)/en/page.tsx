@@ -20,7 +20,7 @@ import { FinalCTA } from "@/components/home/FinalCTA";
 export const metadata: Metadata = {
   title: "Medical expert witness in Valencia — bodily injury assessment",
   description:
-    "English-speaking medical expert witness in Spain. Bodily injury assessment by a consultant in Physical Medicine and Rehabilitation. Reports and court testimony in Valencia, Alicante, Madrid and Murcia.",
+    "English-speaking medical expert witness in Spain. Bodily injury assessment by a consultant in Physical Medicine and Rehabilitation. Reports and court testimony in Valencia, Alzira, Alicante, Madrid and Murcia.",
   alternates: {
     canonical: "/en",
     ...alternativasHreflang("home", SITE_URL),
