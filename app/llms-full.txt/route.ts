@@ -265,7 +265,7 @@ Dra. Clara Vidal Millet · NIF 48597643T · C/ Cirilo Amorós, 57, 46004 Valenci
 ## Encargados del tratamiento
 - Vercel Inc. (EE.UU., DPF / CCT) — alojamiento.
 - Google Ireland Ltd. — correo + videoconsulta (Google Meet), infraestructura europea.
-- Cal.com, Inc. (cal.eu, instancia europea) — reservas.
+- Cal.com, Inc. (EE.UU., DPF / CCT) — reservas.
 
 ## Derechos del interesado
 Acceso, rectificación, supresión (con límites de la historia clínica), limitación, oposición, portabilidad, retirada del consentimiento. Para ejercerlos: clara@draperito.com con copia de DNI.
@@ -283,7 +283,7 @@ URL: https://draperito.com/politica-de-cookies
 
 Almacenamiento local: una sola entrada de localStorage llamada \`cookie-banner-dismissed\` para recordar el cierre del aviso. No identifica al usuario, no se envía a ningún servidor.
 
-Cookies de terceros: al abrir el modal de reserva, Cal.com (cal.eu) instala sus cookies técnicas/funcionales en su dominio. Más información: https://cal.com/cookie-policy
+Cookies de terceros: al abrir el modal de reserva, Cal.com instala sus cookies técnicas/funcionales en su dominio. Más información: https://cal.com/cookie-policy
 
 El bloqueo de cookies de Cal.com puede impedir la reserva de cita.
 
@@ -302,7 +302,7 @@ Contratación de servicios profesionales prestados por Dra. Clara Vidal Millet (
 - **Fase 4 — Ratificación judicial (300 €)**: comparecencia en sede judicial. Incluye desplazamiento dentro de la Comunidad Valenciana.
 
 ## Contratación y pago
-Reservas vía Cal.com (cal.eu). En esta fase inicial el pago no se procesa de forma automatizada en la web; la titular contacta al cliente con instrucciones (transferencia bancaria o Bizum) tras la reserva.
+Reservas vía Cal.com. En esta fase inicial el pago no se procesa de forma automatizada en la web; la titular contacta al cliente con instrucciones (transferencia bancaria o Bizum) tras la reserva.
 
 ## Cancelación
 - Más de 12 h de antelación: reembolso íntegro o reprogramación sin coste.

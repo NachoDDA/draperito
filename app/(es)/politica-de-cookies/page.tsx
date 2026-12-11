@@ -15,7 +15,7 @@ export default function CookiesPage() {
     <LegalPage
       title="Política de Cookies"
       subtitle="Esta web no instala cookies propias de seguimiento ni utiliza analítica. Cal.com puede instalar cookies propias cuando reservas una cita."
-      updated="mayo 2026"
+      updated="diciembre 2026"
     >
       <h2>1. Información general</h2>
       <p>
@@ -89,7 +89,7 @@ export default function CookiesPage() {
       <h2>4. Cookies de terceros — herramienta de reservas (Cal.com)</h2>
       <p>
         Cuando el usuario abre el modal de reserva de cita, se carga contenido
-        del dominio <strong>cal.eu</strong> (Cal.com, instancia europea).
+        del dominio <strong>cal.com</strong> (Cal.com, Inc., Estados Unidos).
         Cal.com instala sus propias cookies en su dominio,{" "}
         <strong>necesarias para el funcionamiento del proceso de reserva</strong>{" "}
         (mantener la sesión, recordar la zona horaria, prevenir fraude). Son,

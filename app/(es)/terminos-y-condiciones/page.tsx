@@ -15,7 +15,7 @@ export default function TerminosPage() {
     <LegalPage
       title="Términos y Condiciones del Servicio"
       subtitle="Cuatro fases de servicio, precios, política de cancelación y alcance del informe pericial médico."
-      updated="mayo 2026"
+      updated="diciembre 2026"
     >
       <h2>1. Objeto</h2>
       <p>
@@ -76,7 +76,7 @@ export default function TerminosPage() {
       <h2>3. Contratación y pago</h2>
       <p>
         La reserva de la cita se gestiona a través de la plataforma{" "}
-        <strong>Cal.com</strong> (instancia europea cal.eu). En esta fase
+        <strong>Cal.com</strong>. En esta fase
         inicial no se procesa el pago de forma automatizada a través de la web:
         una vez confirmada la reserva, la titular contactará al cliente con las
         instrucciones de pago (transferencia bancaria o Bizum) con anterioridad
