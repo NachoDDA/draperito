@@ -13,19 +13,21 @@ export function whatsappUrl(): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
 }
 
-// Cal.com — EU instance. We keep both the full URL (for noscript / fallback)
-// and the short calLink (for the modal embed). The embed library appends
-// the calLink to the embedJsUrl origin (cal.eu).
-// Use the canonical www. host directly — `cal.eu` 301s to `www.cal.eu`,
-// and CSP checks the redirect target, so we'd get blocked on every load
-// if we shipped the bare-domain URL.
-export const CAL_EMBED_JS_URL = "https://www.cal.eu/embed/embed.js";
+// Cal.com. Cal.eu (the EU instance) shut down on 1 Nov 2026; the account was
+// migrated to cal.com under the username `draperito` (it was
+// `clara-vidal-millet-ym8li5` on cal.eu, whose links now 404).
+// We keep both the full URL (for noscript / fallback) and the short calLink
+// (for the modal embed). embed.js opens the booking iframe on its own default
+// origin, app.cal.com. Use that canonical host directly: CSP checks redirect
+// targets. If any Cal host changes, update these AND the Cal hosts in
+// next.config.ts.
+export const CAL_EMBED_JS_URL = "https://app.cal.com/embed/embed.js";
 
-export const CAL_VALORACION_LINK = "clara-vidal-millet-ym8li5/valoracion";
-export const CAL_ABOGADOS_LINK = "clara-vidal-millet-ym8li5/despachos";
+export const CAL_VALORACION_LINK = "draperito/valoracion";
+export const CAL_ABOGADOS_LINK = "draperito/despachos";
 
-export const CAL_VALORACION_URL = `https://cal.eu/${CAL_VALORACION_LINK}`;
-export const CAL_ABOGADOS_URL = `https://cal.eu/${CAL_ABOGADOS_LINK}`;
+export const CAL_VALORACION_URL = `https://cal.com/${CAL_VALORACION_LINK}`;
+export const CAL_ABOGADOS_URL = `https://cal.com/${CAL_ABOGADOS_LINK}`;
 
 // Campo del formulario de reserva donde la calculadora deja su resumen.
 //

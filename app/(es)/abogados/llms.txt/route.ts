@@ -18,7 +18,7 @@ const content = `# Peritaje médico para abogados — Dra. Clara Vidal Millet
 - Informe pericial médico de valoración del daño corporal (desde 500 €)
 - Revisión de informes periciales adversos (desde 100 €)
 - Ratificación judicial del informe (300 €)
-- Reunión profesional gratuita (videollamada): https://cal.eu/clara-vidal-millet-ym8li5/despachos
+- Reunión profesional gratuita (videollamada): https://cal.com/draperito/despachos
 
 ## Enfoque diferencial
 

@@ -77,8 +77,8 @@ The legal notice, privacy policy, cookie policy and terms are published in Spani
 - WhatsApp: +34 696 782 485
 - Practice address: C/ Cirilo Amorós, 57, 46004 Valencia, Spain
 - LinkedIn: https://www.linkedin.com/in/claravidalmillet/
-- Book online (€50 assessment): https://cal.eu/clara-vidal-millet-ym8li5/valoracion
-- Book online (free professional meeting, lawyers): https://cal.eu/clara-vidal-millet-ym8li5/despachos
+- Book online (€50 assessment): https://cal.com/draperito/valoracion
+- Book online (free professional meeting, lawyers): https://cal.com/draperito/despachos
 
 ## Optional
 
