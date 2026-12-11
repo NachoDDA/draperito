@@ -15,7 +15,7 @@ export default function PrivacidadPage() {
     <LegalPage
       title="Política de Privacidad"
       subtitle="Cómo tratamos los datos personales —incluidos datos de salud, categoría especial del art. 9 RGPD— y qué derechos puedes ejercer."
-      updated="mayo 2026"
+      updated="diciembre 2026"
     >
       <h2>1. Responsable del tratamiento</h2>
       <ul>
@@ -92,9 +92,9 @@ export default function PrivacidadPage() {
         <strong>casilla de consentimiento explícito y desmarcable</strong>, si
         quieres que un resumen de la estimación se envíe junto con tu reserva de
         cita. Si la marcas, ese resumen se transmite a{" "}
-        <strong>Cal.com, Inc.</strong> (instancia europea) como parte de los
-        datos de la reserva, y queda incluido en el correo de notificación de la
-        cita. Si no la marcas, la reserva se realiza igualmente y no se
+        <strong>Cal.com, Inc.</strong> (Estados Unidos; ver apartado 8) como
+        parte de los datos de la reserva, y queda incluido en el correo de
+        notificación de la cita. Si no la marcas, la reserva se realiza igualmente y no se
         transmite ninguna información sobre tus lesiones. La base legal es tu{" "}
         <strong>consentimiento explícito</strong> (art. 9.2.a RGPD), revocable
         en cualquier momento.
@@ -199,8 +199,8 @@ export default function PrivacidadPage() {
           alojados en infraestructura europea.
         </li>
         <li>
-          <strong>Cal.com, Inc.</strong> (instancia europea cal.eu) — gestión
-          de reservas de cita. Si autorizas expresamente el envío del resumen
+          <strong>Cal.com, Inc.</strong> (EE. UU.) — gestión de reservas de
+          cita. Si autorizas expresamente el envío del resumen
           de la calculadora, este encargado tratará también esa información.
         </li>
       </ul>
@@ -220,15 +220,18 @@ export default function PrivacidadPage() {
 
       <h2>8. Transferencias internacionales</h2>
       <p>
-        El alojamiento del sitio web se realiza en <strong>Vercel Inc.</strong>{" "}
-        (Estados Unidos). Esta transferencia cuenta con las garantías adecuadas
-        previstas en el RGPD, mediante la adhesión al{" "}
-        <strong>Data Privacy Framework (DPF)</strong> UE-EE. UU. y/o Cláusulas
-        Contractuales Tipo aprobadas por la Comisión Europea.
+        Dos encargados del tratamiento están en <strong>Estados Unidos</strong>:{" "}
+        <strong>Vercel Inc.</strong>, que aloja el sitio web, y{" "}
+        <strong>Cal.com, Inc.</strong>, que gestiona las reservas de cita
+        (incluido, si lo autorizas, el resumen de la calculadora). Estas
+        transferencias cuentan con las garantías adecuadas previstas en el RGPD,
+        mediante la adhesión al{" "}
+        <strong>Data Privacy Framework (DPF)</strong> UE-EE. UU., objeto de la
+        decisión de adecuación de la Comisión Europea de 10 de julio de 2023,
+        y/o Cláusulas Contractuales Tipo aprobadas por la Comisión Europea.
       </p>
       <p>
-        Los datos de Cal.com y Google Workspace se procesan en infraestructura
-        europea.
+        Los datos de Google Workspace se procesan en infraestructura europea.
       </p>
 
       <h2>9. Derechos del interesado</h2>
