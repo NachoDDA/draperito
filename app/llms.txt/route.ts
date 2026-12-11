@@ -89,8 +89,8 @@ Medicina Física y Rehabilitación con capacitación pericial. Trayectoria: guar
 - WhatsApp: +34 696 782 485
 - Dirección profesional: C/ Cirilo Amorós, 57, 46004 Valencia, España
 - LinkedIn: https://www.linkedin.com/in/claravidalmillet/
-- Reserva online (valoración 50 €): https://cal.eu/clara-vidal-millet-ym8li5/valoracion
-- Reserva online (reunión profesional gratuita, abogados): https://cal.eu/clara-vidal-millet-ym8li5/despachos
+- Reserva online (valoración 50 €): https://cal.com/draperito/valoracion
+- Reserva online (reunión profesional gratuita, abogados): https://cal.com/draperito/despachos
 
 ## Optional
 

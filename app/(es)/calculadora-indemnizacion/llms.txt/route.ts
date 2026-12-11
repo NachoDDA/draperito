@@ -33,7 +33,7 @@ const content = `# Calculadora de indemnización por accidente de tráfico — D
 
 ## Siguiente paso
 
-Valoración de viabilidad con la Dra. Clara Vidal Millet, médica especialista en Medicina Física y Rehabilitación. Nº colegiada 462875302 · ICOM Valencia. 20 minutos por videollamada, 50 €, que se descuentan si después se encarga el informe pericial: https://cal.eu/clara-vidal-millet-ym8li5/valoracion
+Valoración de viabilidad con la Dra. Clara Vidal Millet, médica especialista en Medicina Física y Rehabilitación. Nº colegiada 462875302 · ICOM Valencia. 20 minutos por videollamada, 50 €, que se descuentan si después se encarga el informe pericial: https://cal.com/draperito/valoracion
 
 ## Más contexto
 

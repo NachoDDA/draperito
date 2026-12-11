@@ -17,7 +17,7 @@ Perito médico · Valencia
 
 Perito con nº de colegiado 462875302 con capacitación en Valoración del Daño Corporal por el Ilustre Colegio Oficial de Médicos de Valencia.
 
-- CTA principal: Valorar mi caso (50 €) — https://cal.eu/clara-vidal-millet-ym8li5/valoracion
+- CTA principal: Valorar mi caso (50 €) — https://cal.com/draperito/valoracion
 - CTA secundario: Antes, dudas por WhatsApp — +34 696 782 485
 
 Credenciales destacadas:
@@ -149,7 +149,7 @@ Su enfoque multidisciplinar le permite integrar conocimientos de varias áreas m
 
 ¿Tienes una lesión y no sabes por dónde empezar? La forma más rápida de saber si tu caso es viable es reservar una valoración. 20 minutos en videollamada, 50 €, y sales con una respuesta clara.
 
-- Reservar valoración · 50 €: https://cal.eu/clara-vidal-millet-ym8li5/valoracion
+- Reservar valoración · 50 €: https://cal.com/draperito/valoracion
 - Antes, una duda rápida por WhatsApp: +34 696 782 485
 
 El WhatsApp es para resolver dudas generales sobre el proceso. La valoración del caso solo se hace en consulta.
@@ -167,7 +167,7 @@ Para abogados · despachos · aseguradoras
 
 Informes de peritaje y ratificación del dictamen pericial. Trayectoria clínica completa, trazada al baremo, con visión del daño desde la lesión inicial hasta la secuela definitiva.
 
-CTA: Reunión profesional · gratuita — https://cal.eu/clara-vidal-millet-ym8li5/despachos
+CTA: Reunión profesional · gratuita — https://cal.com/draperito/despachos
 (Sujeta a verificación de colegiado + despacho.)
 
 ### Compromiso de servicio
@@ -213,7 +213,7 @@ Presupuesto individualizado por escrito antes de formalizar el encargo. IVA no i
 - Acuerdo NDA disponible si lo necesitas.
 - Sin compromiso de encargo posterior.
 
-Reservar: https://cal.eu/clara-vidal-millet-ym8li5/despachos
+Reservar: https://cal.com/draperito/despachos
 Email para despachos: clara@draperito.com
 
 ---
